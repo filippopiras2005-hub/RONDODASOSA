@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice — RONDODASOSA</title>
+<meta name="description" content="La catena Cesana × Rondo 1 of 1, il pendente SSG × Reebok e i grillz di Rondodasosa, in 3D.">
+<meta name="theme-color" content="#05070f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ice — RONDODASOSA">
+<meta property="og:description" content="La catena Cesana × Rondo 1 of 1, il pendente SSG × Reebok e i grillz di Rondodasosa, in 3D.">
+<meta property="og:image" content="media/m-front.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%279%27 fill=%27%2305070f%27/%3E%3Cpath fill=%27%233d63ff%27 d=%27M20 4l2.6 9.3 8-5.9-4.6 8.6L36 17l-9.2 4.4L32.8 30l-9.1-3.5L20 36l-3.9-9.5L7 30l6-8.6L4 17l10.2-1L9.4 7.4l8 5.9z%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,200..900;1,62..125,200..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=63">
+</head>
+<body class="loading sub">
+<canvas id="gl" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Salta al contenuto</a>
+<div id="progress"></div>
+<div id="cur"><b></b></div>
+<nav id="nav" aria-label="Principale">
+  <a href="index.html" class="logo" aria-label="Rondodasosa, home"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M20 0l3.2 11.5L33 4.2l-5.6 10.6L40 16l-11.3 5.4L36 32l-11.2-4.3L20 40l-4.8-12.3L4 32l7.3-10.6L0 16l12.6-1.2L7 4.2l9.8 7.3z"/></svg> RONDODASOSA</a>
+  <ul><li><a href="index.html" data-scramble>Home</a></li><li><a href="storia.html" data-scramble>Storia</a></li><li><a href="musica.html" data-scramble>Musica</a></li><li><a href="feat.html" data-scramble>Feat.</a></li><li><a href="ice.html" data-scramble>Ice</a></li><li><a href="galleria.html" data-scramble>Galleria</a></li><li><a href="live.html" data-scramble>Live</a></li></ul>
+  <a class="pill mag" href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Ascolta <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg></span></a>
+</nav>
+
+<main id="main">
+<section id="vault" data-cfg="vault" aria-label="Collane in 3D">
+  <div class="vui">
+    <div class="vhint">Trascina per ruotare · rotella o +/− per lo zoom</div>
+    <div class="vside"><div class="crumbs"><a href="index.html">Home</a><span>/</span><span>Ice</span></div><h1>Cesana<br><i>× Rondo</i></h1><p id="vdesc">1 of 1. La M è il logo NY capovolto, la catena è una Miami cuban iced: ogni pietra è un diamante in rilievo.</p></div>
+    <div class="vspec" id="vspec"><button aria-expanded="false"><b>01</b><span>Miami cuban iced</span><em>Maglie larghe e piatte, ricoperte di pietre su tutta la faccia superiore, bordi lucidati a specchio.</em></button><button aria-expanded="false"><b>02</b><span>Chiusura a diamante</span><em>Il box centrale a forma di gemma, interamente pavé. Sul retro, inciso: CESANA × RONDO 1 of 1.</em></button><button aria-expanded="false"><b>03</b><span>Cerniera a perno</span><em>La punta della chiusura scende in una cerniera con perno orizzontale che si aggancia alla barretta tra le punte della M.</em></button><button aria-expanded="false"><b>04</b><span>Pavé in rilievo</span><em>Oltre 2.500 pietre taglio brillante, ognuna nella sua sede con quattro griffe.</em></button><button aria-expanded="false"><b>05</b><span>Retro traforato</span><em>Argento lucido, bordo pieno, campo a nido d'ape e nervature: ruota il pendente per vederlo.</em></button></div>
+    <div id="vdrag" data-cur="Ruota" aria-hidden="true"></div>
+    <div class="vtabs" role="group" aria-label="Scegli la collana"><button aria-pressed="true" data-p="0">M — Cesana × Rondo</button><button aria-pressed="false" data-p="1">SSG × Reebok</button><button aria-pressed="false" id="vback" class="vback">Mostra il retro</button></div>
+    <div class="vzoom"><button id="zout" aria-label="Riduci">−</button><button id="zin" aria-label="Ingrandisci">+</button></div>
+  </div>
+</section>
+<section class="sub" data-cfg="touch" style="padding:150px 0;background:var(--ice);color:var(--ink)">
+  <div class="wrap loupe-wrap">
+    <div class="loupe fade" id="loupe" data-cur="Lente"><img src="media/ig-grillz.jpg" alt="Rondodasosa con i grillz d'argento"><div class="lens"></div></div>
+    <div>
+      <h2 class="h-xl reveal" style="margin-top:22px"><span class="line"><span>Sorriso</span></span><span class="line"><span><i>d'argento.</i></span></span></h2>
+      <p class="fade" style="max-width:36ch;line-height:1.6;color:#41465a;margin:26px 0">Passa sopra la foto: la lente ingrandisce i grillz tre volte. Sul telefono tieni premuto e trascina.</p>
+      <a class="pill mag fade" href="galleria.html">Tutte le foto <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+  </div>
+</section>
+<section class="sub" data-cfg="tracks" style="padding:120px 0 140px">
+  <div class="wrap">
+    <h2 class="h-xl reveal" style="margin-bottom:50px"><span class="line"><span>Dal suo</span></span><span class="line"><span><i>Instagram.</i></span></span></h2>
+    <div class="grid" style="grid-template-columns:repeat(4,1fr)">
+      <a class="card fade" href="galleria.html#ig-pendant-ssg" data-tilt data-cur="Apri" style="border-radius:10px"><div class="img" style="aspect-ratio:3/4"><img src="media/ig-pendant-ssg.jpg" alt="Pendente iced SSG con il vector Reebok"></div><div class="meta"><h3 style="font-size:18px">SSG × Reebok</h3></div></a>
+      <a class="card fade" href="galleria.html#ig-ny" data-tilt data-cur="Apri"><div class="img" style="aspect-ratio:3/4"><img src="media/ig-ny.jpg" alt="Cappello NY iced e catene"></div><div class="meta"><h3 style="font-size:18px">NY iced</h3></div></a>
+      <a class="card fade" href="galleria.html#ig-buckle" data-tilt data-cur="Apri"><div class="img" style="aspect-ratio:3/4"><img src="media/ig-buckle.jpg" alt="Fibbia iced"></div><div class="meta"><h3 style="font-size:18px">La fibbia</h3></div></a>
+      <a class="card fade" href="galleria.html#ig-bw-chain" data-tilt data-cur="Apri"><div class="img" style="aspect-ratio:3/4"><img src="media/ig-bw-chain.jpg" alt="Rondodasosa in bianco e nero con le catene"></div><div class="meta"><h3 style="font-size:18px">Doppia cuban</h3></div></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-foot" data-cfg="stadium">
+  <div class="wrap cols">
+    <div><h3>San Siro<br>non dorme.</h3></div>
+    <div><p class="k">Pagine</p><ul>
+      <li><a href="index.html">Home</a></li><li><a href="storia.html">La storia</a></li><li><a href="musica.html">Musica</a></li><li><a href="feat.html">Feat.</a></li>
+      <li><a href="ice.html">Ice</a></li><li><a href="galleria.html">Galleria</a></li><li><a href="live.html">San Siro 2027</a></li></ul></div>
+    <div><p class="k">Ascolta e segui</p><ul>
+      <li><a href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Apple Music ↗</a></li>
+      <li><a href="https://open.spotify.com/search/rondodasosa" target="_blank" rel="noopener">Spotify ↗</a></li>
+      <li><a href="https://www.youtube.com/results?search_query=rondodasosa" target="_blank" rel="noopener">YouTube ↗</a></li>
+      <li><a href="https://www.instagram.com/rondodasosa/" target="_blank" rel="noopener">Instagram ↗</a></li></ul></div>
+  </div>
+  <div class="wrap frow2"><span>Fan site non ufficiale. Copertine, anteprime e foto © dei rispettivi proprietari (Apple Music, Instagram @rondodasosa).</span><span><a href="#main">Torna su ↑</a></span></div>
+  <div class="giant" id="fgiant" aria-hidden="true"></div>
+</footer>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/core.js?v=63"></script>
+<script src="assets/transition.js?v=63"></script>
+<script src="assets/sparkle.js?v=63"></script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="assets/scene.js?v=63"></script>
+<script>
+(function(){
+const DESC=['1 of 1. La M è il logo NY capovolto, la catena è una Miami cuban iced: ogni pietra è un diamante in rilievo.','Il vector Reebok iced con le lettere SSG impilate, su una cuban iced con occhiello pavé.'];
+const tabs=[...document.querySelectorAll('.vtabs button')];
+window.icePend=0; tabs.forEach(b=>b.onclick=()=>{window.icePend=+b.dataset.p;tabs.forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('vdesc').textContent=DESC[+b.dataset.p]});
+document.querySelectorAll('#vspec button').forEach(b=>b.onclick=()=>{const o=b.getAttribute('aria-expanded')==='true';document.querySelectorAll('#vspec button').forEach(x=>x.setAttribute('aria-expanded','false'));b.setAttribute('aria-expanded',String(!o))});
+// drag to rotate with inertia, idle auto-spin
+let yaw=0,v=.4,drag=false,lx=0,idle=0;let back=false,cyaw=0,snap=0;const vb=document.getElementById('vback');
+vb.onclick=()=>{back=!back;snap=back?0:1.4;vb.setAttribute('aria-pressed',String(back));vb.textContent=back?'Mostra il fronte':'Mostra il retro';if(back){window.icePend=0;tabs.forEach(x=>x.setAttribute('aria-pressed',x.dataset.p==='0'))}idle=0;v=0};const dz=document.getElementById('vdrag');
+dz.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;dz.setPointerCapture(e.pointerId)});
+dz.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-lx;lx=e.clientX;v=dx*.6;yaw+=dx*.01;idle=0});
+['pointerup','pointercancel','lostpointercapture'].forEach(t=>dz.addEventListener(t,()=>drag=false));
+let scale=1;const setS=s=>{scale=Math.min(1.7,Math.max(.7,s));window.pendScale=scale};
+setS(innerHeight<800?.66:.8);
+document.getElementById('zin').onclick=()=>setS(scale+.15);document.getElementById('zout').onclick=()=>setS(scale-.15);
+document.getElementById('vault').addEventListener('wheel',e=>{if(!e.ctrlKey&&Math.abs(e.deltaY)<4)return;},{passive:true});
+dz.addEventListener('wheel',e=>{e.preventDefault();setS(scale-e.deltaY*.0015)},{passive:false});
+let last=performance.now();(function loop(t){const dt=Math.min(.05,(t-last)/1000);last=t;idle+=dt;
+  if(!back&&snap>0&&!drag){snap-=dt;const tgt=Math.round(yaw/(2*Math.PI))*2*Math.PI;yaw+=(tgt-yaw)*Math.min(1,dt*4);v=0;idle=0}
+  else if(back&&!drag){const tgt=Math.round((yaw-Math.PI)/(2*Math.PI))*2*Math.PI+Math.PI;yaw+=(tgt-yaw)*Math.min(1,dt*4);v=0}
+  else if(!drag){v*=Math.pow(.05,dt);if(idle>1.2)v+=(.45-v)*dt;yaw+=v*dt}window.pendYaw=yaw;
+  cyaw+=((back?Math.PI:0)-cyaw)*Math.min(1,dt*4);window.claspYaw=cyaw;requestAnimationFrame(loop)})(last);
+// loupe on the grillz photo
+const L=document.getElementById('loupe'),img=L.querySelector('img'),lens=L.querySelector('.lens');lens.style.backgroundImage=`url(${img.src})`;
+function mv(x,y){const r=L.getBoundingClientRect(),px=x-r.left,py=y-r.top,Z=3;lens.style.left=px+'px';lens.style.top=py+'px';
+  lens.style.backgroundSize=`${r.width*Z}px ${r.height*Z}px`;lens.style.backgroundPosition=`${-px*Z+110}px ${-py*Z+110}px`}
+L.addEventListener('pointermove',e=>{L.classList.add('on');mv(e.clientX,e.clientY)});L.addEventListener('pointerleave',()=>L.classList.remove('on'));
+L.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'){L.classList.add('on');mv(e.clientX,e.clientY)}});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musica — RONDODASOSA</title>
+<meta name="description" content="Tutti gli album di Rondodasosa: copertine, tracklist complete e anteprime da ascoltare.">
+<meta name="theme-color" content="#05070f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Musica — RONDODASOSA">
+<meta property="og:description" content="Tutti gli album di Rondodasosa: copertine, tracklist complete e anteprime da ascoltare.">
+<meta property="og:image" content="covers/trenches-baby.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%279%27 fill=%27%2305070f%27/%3E%3Cpath fill=%27%233d63ff%27 d=%27M20 4l2.6 9.3 8-5.9-4.6 8.6L36 17l-9.2 4.4L32.8 30l-9.1-3.5L20 36l-3.9-9.5L7 30l6-8.6L4 17l10.2-1L9.4 7.4l8 5.9z%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,200..900;1,62..125,200..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=63">
+</head>
+<body class="loading sub">
+<canvas id="gl" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Salta al contenuto</a>
+<div id="progress"></div>
+<div id="cur"><b></b></div>
+<nav id="nav" aria-label="Principale">
+  <a href="index.html" class="logo" aria-label="Rondodasosa, home"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M20 0l3.2 11.5L33 4.2l-5.6 10.6L40 16l-11.3 5.4L36 32l-11.2-4.3L20 40l-4.8-12.3L4 32l7.3-10.6L0 16l12.6-1.2L7 4.2l9.8 7.3z"/></svg> RONDODASOSA</a>
+  <ul><li><a href="index.html" data-scramble>Home</a></li><li><a href="storia.html" data-scramble>Storia</a></li><li><a href="musica.html" data-scramble>Musica</a></li><li><a href="feat.html" data-scramble>Feat.</a></li><li><a href="ice.html" data-scramble>Ice</a></li><li><a href="galleria.html" data-scramble>Galleria</a></li><li><a href="live.html" data-scramble>Live</a></li></ul>
+  <a class="pill mag" href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Ascolta <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg></span></a>
+</nav>
+
+<main id="main">
+<section class="sub-hero" data-cfg="crate" style="min-height:76svh">
+  <div class="wrap">
+    <div class="crumbs hero-in"><a href="index.html">Home</a><span>/</span><span>Musica</span></div>
+    <h1 class="hero-in">Sei<br><i>vinili.</i></h1>
+    <p class="hero-in">Passa sopra una copertina e il disco esce dalla busta. Clicca per aprire l'album: tracklist completa, ogni brano si ascolta in anteprima.</p>
+    <div class="stats hero-in" style="justify-content:flex-start;text-align:left;margin-top:40px;color:#fff">
+      <div class="stat"><div class="n"><span class="cnt" data-to="6" data-pad="2">00</span></div><div class="t" style="color:rgba(255,255,255,.6)">Progetti</div></div>
+      <div class="stat"><div class="n"><span class="cnt" data-to="91">0</span></div><div class="t" style="color:rgba(255,255,255,.6)">Tracce</div></div>
+      <div class="stat"><div class="n" id="mins">0</div><div class="t" style="color:rgba(255,255,255,.6)">Minuti</div></div>
+    </div>
+  </div>
+</section>
+<section class="sub" data-cfg="disco">
+  <div class="wrap"><div class="crates" id="crates"></div></div>
+</section>
+<!-- timeline: every release hangs from a chrome chain; scrolling down slides the chain sideways -->
+<section id="mtl" class="mtl scene" data-cfg="crate" aria-labelledby="mtl-h">
+  <div class="mtl-stick">
+    <div class="wrap mtl-head"><h2 id="mtl-h">Ogni uscita, <i>appesa alla catena.</i></h2></div>
+    <div class="mtl-track" id="mtlTrack"><div class="mtl-chain" id="mtlChain" aria-hidden="true"></div><ol class="mtl-items" id="mtlItems"></ol></div>
+    <div class="mtl-prog" aria-hidden="true"><i id="mtlBar"></i></div>
+  </div>
+</section>
+
+<section class="sub" data-cfg="tracks" style="padding:40px 0 140px;background:radial-gradient(90% 60% at 100% 40%,rgba(255,43,43,.18),transparent 60%),#07070d">
+  <div class="wrap">
+    <h2 class="h-xl reveal" style="margin:24px 0 50px"><span class="line"><span>Fuori dagli</span></span><span class="line"><span><i>album.</i></span></span></h2>
+    <ul class="tlist" id="singles"></ul>
+  </div>
+</section>
+</main>
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+  <button class="close" aria-label="Chiudi album" data-cur="Chiudi"><svg viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <div class="left"><div class="bg"></div><div class="cover"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></div><h2 id="shTitle"></h2><div class="sm" id="shMeta"></div></div>
+  <div class="right"><div class="acts" id="shActs"></div><ol id="shList"></ol><div class="nav2"><button class="tbtn" id="shPrev">← Album precedente</button><button class="tbtn" id="shNext">Album successivo →</button></div></div>
+</div>
+<footer class="site-foot" data-cfg="stadium">
+  <div class="wrap cols">
+    <div><h3>San Siro<br>non dorme.</h3></div>
+    <div><p class="k">Pagine</p><ul>
+      <li><a href="index.html">Home</a></li><li><a href="storia.html">La storia</a></li><li><a href="musica.html">Musica</a></li><li><a href="feat.html">Feat.</a></li>
+      <li><a href="ice.html">Ice</a></li><li><a href="galleria.html">Galleria</a></li><li><a href="live.html">San Siro 2027</a></li></ul></div>
+    <div><p class="k">Ascolta e segui</p><ul>
+      <li><a href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Apple Music ↗</a></li>
+      <li><a href="https://open.spotify.com/search/rondodasosa" target="_blank" rel="noopener">Spotify ↗</a></li>
+      <li><a href="https://www.youtube.com/results?search_query=rondodasosa" target="_blank" rel="noopener">YouTube ↗</a></li>
+      <li><a href="https://www.instagram.com/rondodasosa/" target="_blank" rel="noopener">Instagram ↗</a></li></ul></div>
+  </div>
+  <div class="wrap frow2"><span>Fan site non ufficiale. Copertine, anteprime e foto © dei rispettivi proprietari (Apple Music, Instagram @rondodasosa).</span><span><a href="#main">Torna su ↑</a></span></div>
+  <div class="giant" id="fgiant" aria-hidden="true"></div>
+</footer>
+<script src="albums.js"></script>
+<script src="tracks.js?v=2"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/core.js?v=63"></script>
+<script src="assets/transition.js?v=63"></script>
+<script src="assets/sparkle.js?v=63"></script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="assets/scene.js?v=63"></script>
+<script>
+(function(){
+const A=window.ALBUMS_DATA, KEYS=['giovane-rondo','trenches-baby','motivation','blue-tape','mattia','mattia7'];
+const PLAY='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg>';
+const ARROW='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const mmss=ms=>{const s=Math.round(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const yr=k=>A[k].date.slice(0,4);
+const crates=document.getElementById('crates');
+let total=0; KEYS.forEach(k=>A[k].tracks.forEach(t=>total+=t.ms));
+const minsEl=document.getElementById('mins'); minsEl.innerHTML=`<span class="cnt" data-to="${Math.round(total/60000)}">0</span>`;
+crates.innerHTML=KEYS.map((k,i)=>`<button class="crate fade" data-k="${k}" data-cur="Apri" style="transition-delay:${(i%3)*.08}s" aria-label="Apri ${A[k].title}">
+  <div class="sl"><div class="vinyl"><i class="lbl" style="background-image:url(covers/${k}.jpg)"></i></div><div class="sleeve"><img src="covers/${k}.jpg" alt=""></div></div>
+  <div class="meta"><h3>${A[k].title}</h3><span class="y">${yr(k)}</span></div>
+  <div class="info">${A[k].tracks.length} tracce · ${mmss(A[k].tracks.reduce((s,t)=>s+t.ms,0)).replace(/:(\d\d)$/,' min')}</div></button>`).join('');
+crates.querySelectorAll('.fade').forEach(el=>RDS.reveal(el));
+const sheet=document.getElementById('sheet'), list=document.getElementById('shList');
+let openK=null, lastFocus=null;
+function trackList(k){return A[k].tracks.map(t=>({t:t.t,a:t.a,al:A[k].title,p:t.p,u:t.u,c:`covers/${k}.jpg`,k}))}
+window.openAlbum=(k,ev)=>open(k,ev);
+function open(k,ev){
+  openK=k; const a=A[k]; lastFocus=document.activeElement;
+  if(ev){sheet.style.setProperty('--ox',ev.clientX+'px');sheet.style.setProperty('--oy',ev.clientY+'px')}else{sheet.style.setProperty('--ox','50%');sheet.style.setProperty('--oy','50%')}
+  sheet.querySelector('.left .bg').style.backgroundImage=`url(covers/${k}.jpg)`;
+  sheet.querySelector('.cover img').src=`covers/${k}.jpg`; sheet.querySelector('.cover img').alt=`Copertina ${a.title}`;
+  document.getElementById('shTitle').textContent=a.title;
+  const d=new Date(a.date); document.getElementById('shMeta').textContent=`${a.artist} · ${d.toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'})} · ${a.tracks.length} tracce`;
+  document.getElementById('shActs').innerHTML=`<button class="pill mag" id="playAll">Riproduci tutto <span class="dot">${PLAY}</span></button><a class="pill mag" style="background:#fff;color:#05070f" href="${a.url}" target="_blank" rel="noopener">Apple Music <span class="dot" style="background:#05070f;color:#fff">${ARROW}</span></a>`;
+  sheet.querySelectorAll('.mag').forEach(RDS.magnet);
+  document.getElementById('playAll').onclick=()=>RDS.play(trackList(k),0);
+  list.innerHTML=a.tracks.map((t,i)=>`<li><button data-i="${i}" data-cur="Play"><span class="tn">${String(t.n).padStart(2,'0')}</span><span><span class="tt">${t.t}</span><span class="tf">${t.a}</span></span><span class="td">${mmss(t.ms)}</span><span class="tp">${PLAY}</span></button></li>`).join('');
+  list.querySelectorAll('button').forEach(b=>b.onclick=()=>RDS.play(trackList(k),+b.dataset.i));
+  markPlaying(); sheet.classList.add('open'); document.body.classList.add('modal-open'); window.lenis&&lenis.stop();
+  history.replaceState(null,'','#'+k); setTimeout(()=>sheet.querySelector('.close').focus(),400); sheet.querySelector('.right').scrollTop=0;
+}
+function close(){sheet.classList.remove('open');document.body.classList.remove('modal-open');window.lenis&&lenis.start();openK=null;history.replaceState(null,'',location.pathname);lastFocus&&lastFocus.focus()}
+function step(d){const i=KEYS.indexOf(openK);open(KEYS[(i+d+KEYS.length)%KEYS.length])}
+crates.addEventListener('click',e=>{const c=e.target.closest('.crate');if(c)open(c.dataset.k,e)});
+sheet.querySelector('.close').onclick=close; document.getElementById('shPrev').onclick=()=>step(-1); document.getElementById('shNext').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(!openK)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);
+  if(e.key==='Tab'){const f=[...sheet.querySelectorAll('button,a')];if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus()}}});
+function markPlaying(){const c=RDS.current();list.querySelectorAll('button').forEach(b=>b.classList.toggle('on',!!(c.t&&c.t.k===openK&&+b.dataset.i===c.i&&c.playing)));
+  crates.querySelectorAll('.crate').forEach(cr=>cr.classList.toggle('spin',!!(c.t&&c.t.k===cr.dataset.k&&c.playing)))}
+document.addEventListener('rds:track',markPlaying); document.addEventListener('rds:state',markPlaying);
+if(location.hash&&A[location.hash.slice(1)])setTimeout(()=>open(location.hash.slice(1)),700);
+// singles & feats
+const order=['MOVIE (feat. Central Cee)','DUBAI','NEW YORK','RED&BLUE','TOWN','ADDERALL','WELCOME TO MYLAN','AL PACINO','STURDY','SLATT (feat. Capo Plaza)'];
+const S=order.map(n=>TRACKS.find(t=>t.t===n)).filter(Boolean).map(t=>({t:t.t,a:t.a,al:t.al.replace(' - Single',''),p:t.p,u:t.u,c:t.c,y:t.y}));
+const ul=document.getElementById('singles');
+ul.innerHTML=S.map((t,i)=>`<li class="trow fade" data-i="${i}" data-cur="Play"><span class="no">${String(i+1).padStart(2,'0')}</span><img src="${t.c}" alt="" loading="lazy"><div><div class="tt">${t.t}</div><div class="al">${t.al} · ${t.a}</div></div><span class="y">${t.y}</span><button class="play" aria-label="Riproduci ${t.t}"><span class="ico">${PLAY}</span><span class="eq"><i></i><i></i><i></i></span></button></li>`).join('');
+ul.querySelectorAll('.trow').forEach(r=>{RDS.reveal(r);r.addEventListener('click',()=>RDS.play(S,+r.dataset.i))});
+function markS(){const c=RDS.current();ul.querySelectorAll('.trow').forEach(r=>r.classList.toggle('on',!!(c.list===S&&+r.dataset.i===c.i&&c.playing)))}
+document.addEventListener('rds:track',markS);document.addEventListener('rds:state',markS);
+})();
+
+/* ---------- timeline: albums + singles hanging from a chain, horizontal on vertical scroll ---------- */
+(function(){const sec=document.getElementById('mtl');if(!sec)return;
+  const A=window.ALBUMS_DATA||{},T=window.TRACKS||[],items=[];
+  Object.entries(A).forEach(([k,a])=>items.push({k,kind:'Album',t:a.title,d:a.date,y:a.date.slice(0,4),c:'covers/'+k+'.jpg',n:a.count+' tracce',href:'#'+k}));
+  T.filter(t=>/single/i.test(t.al)).forEach(t=>items.push({kind:'Singolo',t:t.t,d:t.d||t.y+'-06-30',y:t.y,c:t.c,n:t.a,u:t.u,tr:t}));
+  items.sort((a,b)=>a.d<b.d?-1:1);
+  const MESI=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
+  const ol=document.getElementById('mtlItems');let lastY='';
+  ol.innerHTML=items.map((it,i)=>{const yr=it.y!==lastY;lastY=it.y;const dd=(it.kind==='Album'||it.tr&&it.tr.d)?`${+it.d.slice(8,10)} ${MESI[+it.d.slice(5,7)-1]} ${it.y}`:it.y;
+    return `${yr?`<li class="mtl-year" aria-hidden="true">${it.y}</li>`:''}<li class="mtl-it ${it.kind==='Album'?'big':''}" style="--i:${i}"><span class="mtl-hook"></span>
+      ${it.href?`<a href="${it.href}" class="mtl-card" data-k="${it.k}" data-cur="Apri">`:`<button class="mtl-card" data-i="${i}" data-cur="Play">`}<img src="${it.c}" alt="" loading="lazy"><span><em>${it.kind} · ${dd}</em><b>${it.t}</b><small>${it.n}</small></span>${it.href?'</a>':'</button>'}</li>`}).join('');
+  ol.querySelectorAll('button.mtl-card').forEach(b=>b.onclick=()=>{const it=items[+b.dataset.i];RDS.play([{...it.tr}],0)});
+  ol.querySelectorAll('a.mtl-card').forEach(a=>a.addEventListener('click',e=>{const k=a.dataset.k;if(window.openAlbum){e.preventDefault();openAlbum(k,e)}else{location.hash=k;dispatchEvent(new HashChangeEvent('hashchange'))}}));
+  // chain links
+  const ch=document.getElementById('mtlChain');
+  const lay=()=>{const w=ol.scrollWidth+innerWidth;ch.innerHTML=Array.from({length:Math.ceil(w/26)},(_,i)=>`<i style="left:${i*26}px"></i>`).join('');sec.style.height=(ol.scrollWidth*.9+innerHeight)+'px'};
+  lay();addEventListener('resize',lay);
+  const track=document.getElementById('mtlTrack'),bar=document.getElementById('mtlBar'),cards=[...ol.querySelectorAll('.mtl-it')];let sw=0;
+  (function f(){const b=sec.getBoundingClientRect(),p=Math.min(1,Math.max(0,-b.top/Math.max(1,b.height-innerHeight)));
+    if(b.bottom>0&&b.top<innerHeight){const max=ol.scrollWidth-innerWidth*.6;track.style.transform=`translateX(${-p*max}px)`;bar.style.transform=`scaleX(${p})`;
+      sw+=((window.scrollVel||0)*.9-sw)*.08;const a=Math.max(-14,Math.min(14,sw));cards.forEach((c,i)=>c.style.setProperty('--sw',(a*(i%2?1:-.8)).toFixed(2)+'deg'))}
+    requestAnimationFrame(f)})();
+})();
+</script>
+</body>
+</html>

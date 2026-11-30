@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>San Siro 2027 — RONDODASOSA</title>
+<meta name="description" content="Rondodasosa live allo stadio di San Siro, estate 2027: annunciato su Instagram. Accendi la tua torcia.">
+<meta name="theme-color" content="#05070f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="San Siro 2027 — RONDODASOSA">
+<meta property="og:description" content="Rondodasosa live allo stadio di San Siro, estate 2027: annunciato su Instagram. Accendi la tua torcia.">
+<meta property="og:image" content="media/ig-sansiro.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%279%27 fill=%27%2305070f%27/%3E%3Cpath fill=%27%233d63ff%27 d=%27M20 4l2.6 9.3 8-5.9-4.6 8.6L36 17l-9.2 4.4L32.8 30l-9.1-3.5L20 36l-3.9-9.5L7 30l6-8.6L4 17l10.2-1L9.4 7.4l8 5.9z%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,200..900;1,62..125,200..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=63">
+</head>
+<body class="loading sub" style="background:#02030a">
+<canvas id="stadium" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Salta al contenuto</a>
+<div id="progress"></div>
+<div id="cur"><b></b></div>
+<nav id="nav" aria-label="Principale">
+  <a href="index.html" class="logo" aria-label="Rondodasosa, home"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M20 0l3.2 11.5L33 4.2l-5.6 10.6L40 16l-11.3 5.4L36 32l-11.2-4.3L20 40l-4.8-12.3L4 32l7.3-10.6L0 16l12.6-1.2L7 4.2l9.8 7.3z"/></svg> RONDODASOSA</a>
+  <ul><li><a href="index.html" data-scramble>Home</a></li><li><a href="storia.html" data-scramble>Storia</a></li><li><a href="musica.html" data-scramble>Musica</a></li><li><a href="feat.html" data-scramble>Feat.</a></li><li><a href="ice.html" data-scramble>Ice</a></li><li><a href="galleria.html" data-scramble>Galleria</a></li><li><a href="live.html" data-scramble>Live</a></li></ul>
+  <a class="pill mag" href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Ascolta <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg></span></a>
+</nav>
+
+<main id="main">
+<section class="live-hero">
+  <div class="crumbs hero-in" style="justify-content:center"><a href="index.html">Home</a><span>/</span><span>Live</span></div>
+  <h1 class="hero-in">San Siro<i>Stadio · estate 2027</i></h1>
+  <p class="hero-in">Annunciato su Instagram: Rondodasosa live allo stadio di San Siro, nel quartiere dove è cresciuto. Data e biglietti non sono ancora stati annunciati.</p>
+  <div class="hero-in"><button class="torch mag" id="torch" data-cur="Accendi"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1h4l-1 5h3l-6 9 1-6H4z" fill="currentColor"/></svg>Accendi la tua torcia</button></div>
+  <div id="tcount" class="hero-in" aria-live="polite"></div>
+</section>
+<section class="live-info">
+  <div class="wrap grid2">
+    <div class="poster fade" data-tilt><img src="media/ig-sansiro.jpg" alt="Locandina: Rondodasosa live concert, San Siro Stadio, Milano, estate 2027"></div>
+    <div>
+      <h2 class="h-xl reveal"><span class="line"><span>Il ritorno</span></span><span class="line"><span><i>a casa.</i></span></span></h2>
+      <dl class="fade"><dt>Dove</dt><dd>Stadio San Siro, Milano</dd><dt>Quando</dt><dd>Estate 2027 — data da annunciare</dd><dt>Biglietti</dt><dd>Non ancora in vendita</dd><dt>Fonte</dt><dd>Locandina pubblicata su Instagram @rondodasosa</dd></dl>
+      <div class="fade" style="display:flex;gap:10px;flex-wrap:wrap"><a class="pill mag" href="https://www.instagram.com/rondodasosa/" target="_blank" rel="noopener">Segui gli aggiornamenti <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill mag" style="background:#fff;color:#05070f" href="storia.html">La sua storia <span class="dot" style="background:#05070f;color:#fff"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- journey: scroll draws the stadium and lights up the milestones; the 3D camera flies over the pitch -->
+<section class="lvj" id="lvj" aria-labelledby="lvj-h">
+  <div class="lvj-stick">
+    <div class="wrap lvj-head"><h2 id="lvj-h">Da San Siro <i>a San Siro.</i></h2></div>
+    <svg class="lvj-ring" viewBox="0 0 1000 600" aria-hidden="true"><ellipse cx="500" cy="300" rx="440" ry="250" pathLength="1"/><ellipse class="in" cx="500" cy="300" rx="300" ry="160" pathLength="1"/><rect class="pitch" x="380" y="230" width="240" height="140" rx="6" pathLength="1"/></svg>
+    <ol class="lvj-steps">
+      <li style="--i:0"><b>2020</b><h3>Giovane Rondo</h3><p>Il primo album: sette tracce, con Capo Plaza e Shiva.</p></li>
+      <li style="--i:1"><b>2022</b><h3>Numero 1</h3><p>Trenches Baby entra al primo posto della classifica FIMI.</p></li>
+      <li style="--i:2"><b>2024</b><h3>Blue Tape</h3><p>Tredici tracce, solo lui, tutto in blu.</p></li>
+      <li style="--i:3"><b>2025</b><h3>MATTIA</h3><p>L'album col suo nome debutta al numero 3 FIMI.</p></li>
+      <li style="--i:4" class="last"><b>2027</b><h3>San Siro Stadio</h3><p>Il live annunciato su Instagram, nel quartiere dove è cresciuto.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- dream setlist: a fan wish list, saved in this browser -->
+<section class="lvs" id="lvs" aria-labelledby="lvs-h">
+  <div class="wrap">
+    <h2 id="lvs-h" class="lvh">Cosa vorresti <i>sentire live?</i></h2>
+    <p class="lvsub">Tocca i brani: ognuno accende un faro. La tua scaletta resta salvata in questo browser. È un gioco da fan, non la scaletta ufficiale.</p>
+    <div class="lvs-bar"><span id="lvsN">0</span> brani scelti · <button id="lvsClear" type="button">Azzera</button></div>
+    <div class="lvs-grid" id="lvsGrid"></div>
+  </div>
+</section>
+
+<!-- the wave: a crowd of phone lights, scroll or press to start the ola -->
+<section class="lvo" id="lvo" aria-labelledby="lvo-h">
+  <div class="wrap lvo-head"><h2 id="lvo-h" class="lvh">Uno stadio <i>di torce accese.</i></h2>
+    <button class="pill mag" id="olaBtn" type="button" data-cur="Ola">Fai partire la ola <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg></span></button></div>
+  <canvas id="crowd" aria-label="Il pubblico di San Siro con le torce accese"></canvas>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap cols">
+    <div><h3>San Siro<br>non dorme.</h3></div>
+    <div><p class="k">Pagine</p><ul>
+      <li><a href="index.html">Home</a></li><li><a href="storia.html">La storia</a></li><li><a href="musica.html">Musica</a></li><li><a href="feat.html">Feat.</a></li>
+      <li><a href="ice.html">Ice</a></li><li><a href="galleria.html">Galleria</a></li><li><a href="live.html">San Siro 2027</a></li></ul></div>
+    <div><p class="k">Ascolta e segui</p><ul>
+      <li><a href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Apple Music ↗</a></li>
+      <li><a href="https://open.spotify.com/search/rondodasosa" target="_blank" rel="noopener">Spotify ↗</a></li>
+      <li><a href="https://www.youtube.com/results?search_query=rondodasosa" target="_blank" rel="noopener">YouTube ↗</a></li>
+      <li><a href="https://www.instagram.com/rondodasosa/" target="_blank" rel="noopener">Instagram ↗</a></li></ul></div>
+  </div>
+  <div class="wrap frow2"><span>Fan site non ufficiale. Copertine, anteprime e foto © dei rispettivi proprietari (Apple Music, Instagram @rondodasosa).</span><span><a href="#main">Torna su ↑</a></span></div>
+  <div class="giant" id="fgiant" aria-hidden="true"></div>
+</footer>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/core.js?v=63"></script>
+<script src="assets/transition.js?v=63"></script>
+<script src="assets/sparkle.js?v=63"></script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const cv=document.getElementById('stadium');
+let ok=true;try{ok=!!document.createElement('canvas').getContext('webgl2')}catch(e){ok=false}
+if(!ok){cv.remove()}else{
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,innerWidth<760?1.5:2));R.setClearColor(0x02030a);
+const S=new THREE.Scene();S.fog=new THREE.FogExp2(0x02030a,.016);
+const cam=new THREE.PerspectiveCamera(50,1,.1,200);
+const rs=()=>{R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()};rs();addEventListener('resize',rs);
+// pitch
+const pitch=new THREE.Mesh(new THREE.CircleGeometry(1,64),new THREE.MeshBasicMaterial({color:0x0b3d1c}));pitch.scale.set(7,4.6,1);pitch.rotation.x=-Math.PI/2;S.add(pitch);
+const lines=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(9,5.6,2,1)),new THREE.LineBasicMaterial({color:0x2f8f55,transparent:true,opacity:.5}));lines.rotation.x=-Math.PI/2;lines.position.y=.01;S.add(lines);
+// stage
+const stage=new THREE.Mesh(new THREE.BoxGeometry(3.2,.6,1),new THREE.MeshBasicMaterial({color:0x10131f}));stage.position.set(0,.3,-4.2);S.add(stage);
+const beams=[];for(let i=0;i<6;i++){const g=new THREE.ConeGeometry(.9,14,24,1,true);g.translate(0,-7,0);const m=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color:i%2?0x3d63ff:0x50dcff,transparent:true,opacity:.07,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide}));m.position.set(-1.5+i*.6,7,-4.4);S.add(m);beams.push(m)}
+// crowd: phone lights in a bowl
+const rows=46,per=440,N=rows*per,pos=new Float32Array(N*3),col=new Float32Array(N*3),base=new Float32Array(N);
+const c=new THREE.Color();let k=0;
+for(let r=0;r<rows;r++){const a=8.2+r*.34,b=5.6+r*.27,y=.2+r*.2;for(let j=0;j<per;j++){const t=j/per*Math.PI*2+r*.1,jit=(Math.random()-.5)*.12;
+  pos[k*3]=Math.cos(t)*(a+jit);pos[k*3+1]=y+Math.random()*.08;pos[k*3+2]=Math.sin(t)*(b+jit);
+  const warm=Math.random();c.set(warm<.55?0xfff1d6:warm<.85?0x9fb6ff:0x50dcff);const br=.25+Math.random()*.75;base[k]=br;
+  col[k*3]=c.r*br;col[k*3+1]=c.g*br;col[k*3+2]=c.b*br;k++}}
+const bc=col.slice();const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));g.setAttribute('color',new THREE.BufferAttribute(col,3));
+const tex=(()=>{const d=document.createElement('canvas');d.width=d.height=64;const x=d.getContext('2d');const gr=x.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.25,'rgba(255,255,255,.6)');gr.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=gr;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(d)})();
+const crowd=new THREE.Points(g,new THREE.PointsMaterial({size:.22,map:tex,vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));S.add(crowd);
+// your torches
+const mine=new THREE.Group();S.add(mine);const torchMat=new THREE.SpriteMaterial({map:tex,color:0xffffff,blending:THREE.AdditiveBlending,depthWrite:false});
+const flying=[];let count=+localStorage.getItem('rds-torches')||0;const tc=document.getElementById('tcount');
+const upd=()=>tc.textContent=count?`Hai acceso ${count} ${count===1?'torcia':'torce'} su questo dispositivo`:'';upd();
+for(let i=0;i<Math.min(count,60);i++){const s=new THREE.Sprite(torchMat);s.scale.setScalar(.5);const t=Math.random()*6.28,r=Math.random()*12;s.position.set(Math.cos(t)*(8.2+r*.34),.3+r*.2,Math.sin(t)*(5.6+r*.27));mine.add(s)}
+document.getElementById('torch').addEventListener('click',()=>{const s=new THREE.Sprite(torchMat);s.scale.setScalar(.9);s.position.copy(cam.position).add(new THREE.Vector3(0,-1,-2).applyQuaternion(cam.quaternion));
+  const t=Math.random()*6.28,r=Math.random()*20;flying.push({s,from:s.position.clone(),to:new THREE.Vector3(Math.cos(t)*(8.2+r*.34),.3+r*.2,Math.sin(t)*(5.6+r*.27)),k:0});mine.add(s);
+  count++;localStorage.setItem('rds-torches',count);upd();});
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const clock=new THREE.Clock();
+(function loop(){const t=clock.getElapsedTime(),dt=Math.min(clock.getDelta(),.05);const sp=Math.min(1,scrollY/innerHeight);
+  const jp=window.liveJ||0,ang=t*.05+mx*.6+jp*2.2;const rad=36-sp*8-jp*14;cam.position.set(Math.sin(ang)*rad,15+sp*3-my*3+jp*18,Math.cos(ang)*rad);cam.lookAt(0,2-sp-jp*2,0);
+  // twinkle a few hundred lights per frame
+  const ca=g.attributes.color;const ola=window.liveOla||0;for(let n=0;n<700+ola*2500;n++){const i=(Math.random()*N)|0,f=Math.random()<.5?1.9+ola:.45;for(let q=0;q<3;q++)ca.array[i*3+q]=Math.min(1,bc[i*3+q]*f)}
+  ca.needsUpdate=true;
+  beams.forEach((b,i)=>{b.rotation.z=Math.sin(t*.6+i)*.5;b.rotation.x=Math.cos(t*.5+i*.7)*.35;b.material.opacity=.05+.04*Math.sin(t*2+i)});
+  flying.forEach(f=>{if(f.k>=1)return;f.k=Math.min(1,f.k+.012);const e=1-Math.pow(1-f.k,3);f.s.position.lerpVectors(f.from,f.to,e);f.s.position.y+=Math.sin(e*Math.PI)*3;f.s.scale.setScalar(.9-.4*e)});
+  R.render(S,cam);requestAnimationFrame(loop)})();
+}
+</script>
+
+
+<script src="albums.js"></script>
+<script>
+/* journey: progress through the pinned section */
+(function(){const sec=document.getElementById('lvj'),steps=[...sec.querySelectorAll('.lvj-steps li')],ring=sec.querySelector('.lvj-ring');
+  const cl=v=>Math.min(1,Math.max(0,v));
+  (function f(){const b=sec.getBoundingClientRect(),p=cl(-b.top/Math.max(1,b.height-innerHeight));
+    window.liveJ=b.top<innerHeight&&b.bottom>0?Math.sin(p*Math.PI)*.9:0;
+    ring.style.setProperty('--d',cl(p*1.4));
+    const A=steps.map((s,i)=>cl((p-.08-i*.17)/.12));steps.forEach((s,i)=>{s.style.setProperty('--a',A[i]);s.style.setProperty('--v',A[i]*(1-(A[i+1]||0)))});
+    requestAnimationFrame(f)})();
+})();
+/* dream setlist */
+(function(){const A=window.ALBUMS_DATA||{},grid=document.getElementById('lvsGrid'),KEY='rds-setlist';let pick=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'));
+  const seen=new Set(),songs=[];Object.entries(A).forEach(([k,a])=>a.tracks.forEach(t=>{const n=(t.t||'').replace(/\s*[\(\[]feat\..*$/i,'').trim();if(seen.has(n)||/skit/i.test(n))return;seen.add(n);songs.push({n,k,al:a.title})}));
+  grid.innerHTML=songs.map((s,i)=>`<button type="button" class="lvs-b" aria-pressed="${pick.has(s.n)}" data-n="${s.n.replace(/"/g,'&quot;')}" style="--d:${(i%12)*.03}s"><i></i><b>${s.n}</b><em>${s.al}</em></button>`).join('');
+  const N=document.getElementById('lvsN'),upd=()=>{N.textContent=pick.size;localStorage.setItem(KEY,JSON.stringify([...pick]))};upd();
+  grid.addEventListener('click',e=>{const b=e.target.closest('.lvs-b');if(!b)return;const n=b.dataset.n;pick.has(n)?pick.delete(n):pick.add(n);b.setAttribute('aria-pressed',pick.has(n));b.classList.remove('flash');void b.offsetWidth;b.classList.add('flash');upd()});
+  document.getElementById('lvsClear').onclick=()=>{pick.clear();grid.querySelectorAll('.lvs-b').forEach(b=>b.setAttribute('aria-pressed','false'));upd()};
+})();
+/* the ola: a canvas crowd of phone lights, a wave runs through on scroll or on the button */
+(function(){const cv=document.getElementById('crowd'),g=cv.getContext('2d'),sec=document.getElementById('lvo');let W,H,D=Math.min(devicePixelRatio,2),pts=[];
+  const rs=()=>{W=cv.clientWidth;H=cv.clientHeight;cv.width=W*D;cv.height=H*D;g.setTransform(D,0,0,D,0,0);pts=[];
+    const rows=Math.round(H/14);for(let r=0;r<rows;r++){const y=H*.1+r*(H*.88/rows),sc=.45+r/rows*.9,gap=11*sc;for(let x=-gap*Math.random();x<W+gap;x+=gap*(.8+Math.random()*.5))pts.push({x,y,s:sc,ph:Math.random()*6.28,c:Math.random()<.12?1:0})}};
+  rs();addEventListener('resize',rs);
+  let wave=-1,auto=0;document.getElementById('olaBtn').onclick=()=>{wave=0};
+  (function f(t){const b=sec.getBoundingClientRect(),vis=b.top<innerHeight&&b.bottom>0;
+    if(vis){g.clearRect(0,0,W,H);const p=Math.min(1,Math.max(0,(innerHeight-b.top)/(innerHeight+b.height)));
+      if(wave<0&&p>.45&&!auto){wave=0;auto=1} if(wave>=0){wave+=.012;if(wave>1.4)wave=-1}
+      const wx=wave>=0?wave*(W+400)-200:-9999;window.liveOla=wave>=0?Math.sin(Math.min(1,wave)*Math.PI):0;
+      for(const q of pts){const d=Math.abs(q.x-wx),up=Math.exp(-(d*d)/(2*90*90)),tw=.55+.45*Math.sin(t/400+q.ph);
+        const y=q.y-up*28*q.s,a=Math.min(1,.35+tw*.55+up);g.fillStyle=q.c?`rgba(90,160,255,${a})`:`rgba(255,248,230,${a})`;
+        g.beginPath();g.arc(q.x,y,(1.7+up*1.8)*q.s,0,7);g.fill();if(up>.3){g.fillStyle=`rgba(180,210,255,${up*.15})`;g.beginPath();g.arc(q.x,y,7*q.s*up,0,7);g.fill()}}}
+    requestAnimationFrame(f)})(0);
+})();
+</script>
+</body>
+</html>

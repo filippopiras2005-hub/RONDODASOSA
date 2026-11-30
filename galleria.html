@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galleria — RONDODASOSA</title>
+<meta name="description" content="Una parete infinita di copertine e foto di Rondodasosa: trascina in ogni direzione.">
+<meta name="theme-color" content="#05070f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Galleria — RONDODASOSA">
+<meta property="og:description" content="Una parete infinita di copertine e foto di Rondodasosa: trascina in ogni direzione.">
+<meta property="og:image" content="media/ig-grillz.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%279%27 fill=%27%2305070f%27/%3E%3Cpath fill=%27%233d63ff%27 d=%27M20 4l2.6 9.3 8-5.9-4.6 8.6L36 17l-9.2 4.4L32.8 30l-9.1-3.5L20 36l-3.9-9.5L7 30l6-8.6L4 17l10.2-1L9.4 7.4l8 5.9z%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,200..900;1,62..125,200..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=63">
+</head>
+<body class="loading sub" style="overflow:hidden">
+<a class="skip" href="#main">Salta al contenuto</a>
+<div id="progress"></div>
+<div id="cur"><b></b></div>
+<nav id="nav" aria-label="Principale">
+  <a href="index.html" class="logo" aria-label="Rondodasosa, home"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M20 0l3.2 11.5L33 4.2l-5.6 10.6L40 16l-11.3 5.4L36 32l-11.2-4.3L20 40l-4.8-12.3L4 32l7.3-10.6L0 16l12.6-1.2L7 4.2l9.8 7.3z"/></svg> RONDODASOSA</a>
+  <ul><li><a href="index.html" data-scramble>Home</a></li><li><a href="storia.html" data-scramble>Storia</a></li><li><a href="musica.html" data-scramble>Musica</a></li><li><a href="feat.html" data-scramble>Feat.</a></li><li><a href="ice.html" data-scramble>Ice</a></li><li><a href="galleria.html" data-scramble>Galleria</a></li><li><a href="live.html" data-scramble>Live</a></li></ul>
+  <a class="pill mag" href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Ascolta <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg></span></a>
+</nav>
+
+<main id="main">
+<h1 class="sr-only" style="position:absolute;left:-9999px">Galleria</h1>
+<div id="wall" aria-label="Galleria: trascina per esplorare, clicca una foto per aprirla"><div id="wgrid"></div></div>
+<div class="whead"><h1>Galleria</h1><p>Trascina · rotella · frecce — clicca una foto</p></div>
+</main>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Foto">
+  <button class="x" aria-label="Chiudi"><svg viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <button class="p" aria-label="Precedente"><svg viewBox="0 0 12 12"><path d="M7.5 2.5L4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <button class="n" aria-label="Successiva"><svg viewBox="0 0 12 12"><path d="M4.5 2.5L8 6 4.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <figure><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""><figcaption></figcaption></figure>
+</div>
+<script>window.PICS=[{"s": "covers/giovane-rondo.jpg", "c": "Giovane Rondo — 2020", "id": "giovane-rondo"}, {"s": "media/ig-grillz.jpg", "c": "Grillz — Instagram", "id": "ig-grillz"}, {"s": "covers/trenches-baby.jpg", "c": "Trenches Baby — 2022", "id": "trenches-baby"}, {"s": "media/ig-pendant-ssg.jpg", "c": "SSG × Reebok — Instagram", "id": "ig-pendant-ssg"}, {"s": "covers/motivation.jpg", "c": "Motivation 4 the Streetz — 2023", "id": "motivation"}, {"s": "media/star-core.jpg", "c": "La stella — render Gemini", "id": "star-core"}, {"s": "media/ig-ny.jpg", "c": "NY iced — Instagram", "id": "ig-ny"}, {"s": "covers/blue-tape.jpg", "c": "Blue Tape — 2024", "id": "blue-tape"}, {"s": "media/ig-buckle.jpg", "c": "La fibbia — Instagram", "id": "ig-buckle"}, {"s": "covers/mattia.jpg", "c": "MATTIA — 2025", "id": "mattia"}, {"s": "media/m-front.jpg", "c": "Cesana × Rondo — Instagram", "id": "m-front"}, {"s": "covers/mattia7.jpg", "c": "MATTIA 7 — 2026", "id": "mattia7"}, {"s": "media/ig-bw-chain.jpg", "c": "Doppia cuban — Instagram", "id": "ig-bw-chain"}, {"s": "media/ig-sansiro.jpg", "c": "San Siro Stadio 2027 — Instagram", "id": "ig-sansiro"}, {"s": "covers/molly.jpg", "c": "MOLLY — 2026", "id": "molly"}, {"s": "media/chain-redblue.webp", "c": "Red & Blue — render Gemini", "id": "chain-redblue"}, {"s": "media/ig-grillz-zoom.jpg", "c": "Grillz, primo piano", "id": "ig-grillz-zoom"}, {"s": "covers/san-siro.jpg", "c": "SAN SIRO — 2026", "id": "san-siro"}, {"s": "media/pend-ssg.jpg", "c": "SSG — render Gemini", "id": "pend-ssg"}, {"s": "media/ig-reebok.jpg", "c": "Reebok — Instagram", "id": "ig-reebok"}];</script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/core.js?v=63"></script>
+<script src="assets/transition.js?v=63"></script>
+<script src="assets/sparkle.js?v=63"></script>
+<script>
+(function(){
+const P=window.PICS,wall=document.getElementById('wall'),grid=document.getElementById('wgrid');
+const mob=innerWidth<760, CW=mob?230:360, CH=mob?290:440, COLS=5, ROWS=4, W=CW*COLS, H=CH*ROWS;
+const tiles=P.map((p,i)=>{const col=i%COLS,row=Math.floor(i/COLS);const w=CW*(.62+((i*37)%5)/16),h=w*(1.05+((i*13)%4)/10);
+  const el=document.createElement('button');el.className='wt';el.dataset.i=i;el.setAttribute('aria-label',p.c);el.dataset.cur='Apri';
+  el.style.width=w+'px';el.style.height=h+'px';el.innerHTML=`<img src="${p.s}" alt="" draggable="false" loading="${i<12?'eager':'lazy'}"><span>${p.c}</span>`;grid.appendChild(el);
+  return {el,x:col*CW+(CW-w)/2+((i*53)%40-20),y:row*CH+(CH-h)/2+((i*71)%60-30)+(col%2?CH*.35:0)}});
+let ox=-W/2+innerWidth/2,oy=-H/2+innerHeight/2,vx=0,vy=0,drag=false,lx=0,ly=0,moved=0,tx=ox,ty=oy;
+wall.addEventListener('pointerdown',e=>{drag=true;moved=0;lx=e.clientX;ly=e.clientY;vx=vy=0;wall.classList.add('drag');wall.setPointerCapture(e.pointerId)});
+wall.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;tx+=dx;ty+=dy;vx=dx;vy=dy;moved+=Math.abs(dx)+Math.abs(dy)});
+const end=()=>{drag=false;wall.classList.remove('drag')};['pointerup','pointercancel','lostpointercapture'].forEach(t=>wall.addEventListener(t,end));
+wall.addEventListener('wheel',e=>{e.preventDefault();tx-=e.deltaX;ty-=e.deltaY},{passive:false});
+addEventListener('keydown',e=>{if(lb.classList.contains('open'))return;const k={ArrowLeft:[120,0],ArrowRight:[-120,0],ArrowUp:[0,120],ArrowDown:[0,-120]}[e.key];if(k){tx+=k[0];ty+=k[1]}});
+const mod=(a,n)=>((a%n)+n)%n;
+(function loop(){
+  if(!drag){tx+=vx;ty+=vy;vx*=.93;vy*=.93}
+  const px=ox,py=oy;ox+=(tx-ox)*.12;oy+=(ty-oy)*.12;const sx=ox-px,sy=oy-py,sp=Math.min(30,Math.hypot(sx,sy));
+  tiles.forEach(t=>{const X=mod(t.x+ox,W)-CW,Y=mod(t.y+oy,H)-CH;
+    t.el.style.transform=`translate3d(${X}px,${Y}px,0) skew(${-sx*.08}deg,${-sy*.05}deg) scale(${1-sp*.004})`;
+    t.el.style.filter=sp>1.5?`drop-shadow(${(sx*.25).toFixed(1)}px 0 0 rgba(255,40,60,.55)) drop-shadow(${(-sx*.25).toFixed(1)}px 0 0 rgba(60,200,255,.55))`:'none';
+    t.el.style.visibility=(X<-CW*1.2||X>innerWidth+CW*.2||Y<-CH*1.2||Y>innerHeight+CH*.2)?'hidden':'visible'});
+  requestAnimationFrame(loop)})();
+// lightbox
+const lb=document.getElementById('lb'),lim=lb.querySelector('img'),cap=lb.querySelector('figcaption');let li=0,lastF=null;
+function show(i){li=(i+P.length)%P.length;lim.src=P[li].s;lim.alt=P[li].c;cap.textContent=`${P[li].c} — ${li+1}/${P.length}`;history.replaceState(null,'','#'+P[li].id)}
+function openLb(i){lastF=document.activeElement;show(i);lb.classList.add('open');lb.querySelector('.x').focus()}
+function closeLb(){lb.classList.remove('open');history.replaceState(null,'',location.pathname);lastF&&lastF.focus()}
+grid.addEventListener('click',e=>{const t=e.target.closest('.wt');if(t&&moved<8)openLb(+t.dataset.i)});
+lb.querySelector('.x').onclick=closeLb;lb.querySelector('.p').onclick=()=>show(li-1);lb.querySelector('.n').onclick=()=>show(li+1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(li-1);if(e.key==='ArrowRight')show(li+1)});
+const h=location.hash.slice(1);const hi=P.findIndex(p=>p.id===h);if(hi>=0)setTimeout(()=>openLb(hi),600);
+})();
+</script>
+</body>
+</html>
