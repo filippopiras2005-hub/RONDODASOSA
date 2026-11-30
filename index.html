@@ -1,0 +1,648 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RONDODASOSA</title>
+<meta name="description" content="Fan site non ufficiale di Rondodasosa: discografia, tracce, grillz e la catena Cesana × Rondo. Drill da San Siro.">
+<meta name="theme-color" content="#05070f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RONDODASOSA — Drill da San Siro">
+<meta property="og:description" content="Fan site non ufficiale: discografia, tracce, Seven 7oo.">
+<meta property="og:image" content="media/star-core.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%279%27 fill=%27%2305070f%27/%3E%3Cpath fill=%27%233d63ff%27 d=%27M20 4l2.6 9.3 8-5.9-4.6 8.6L36 17l-9.2 4.4L32.8 30l-9.1-3.5L20 36l-3.9-9.5L7 30l6-8.6L4 17l10.2-1L9.4 7.4l8 5.9z%27/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="media/star-core.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,200..900;1,62..125,200..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=63">
+</head>
+<body class="loading">
+<a class="skip" href="#manifesto">Salta al contenuto</a>
+
+<div id="loader" aria-hidden="true">
+  <video class="lvid" id="lvid" src="media/intro-web.mp4" poster="media/intro-poster.jpg" muted playsinline preload="auto"></video>
+  <button class="skip" id="skip">Salta intro →</button>
+  <div class="row"><span>Rondodasosa ✦ Seven 7oo</span><span>Milano — San Siro</span></div>
+  <div>
+        <div class="name" id="lname"></div>
+    <div class="count" id="count">000</div>
+    <div class="bar"><i id="lbar"></i></div>
+  </div>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="progress"></div>
+<div id="cur"><b></b></div>
+<div class="hud" id="hudL"><span class="brk"><span id="hudN">01</span> / <span id="hudTot">11</span></span><span id="hudT">Intro</span></div>
+<div class="hud" id="hudR"><span id="hudP">000</span>%</div>
+
+<nav id="nav" aria-label="Principale">
+  <a href="#hero" class="logo" aria-label="Rondodasosa home">
+    <svg viewBox="0 0 40 40" fill="currentColor"><path d="M20 0l3.2 11.5L33 4.2l-5.6 10.6L40 16l-11.3 5.4L36 32l-11.2-4.3L20 40l-4.8-12.3L4 32l7.3-10.6L0 16l12.6-1.2L7 4.2l9.8 7.3z"/></svg>
+    RONDODASOSA
+  </a>
+  <ul>
+    <li><a href="storia.html">Storia</a></li>
+    <li><a href="musica.html">Musica</a></li>
+    <li><a href="feat.html">Feat.</a></li>
+    <li><a href="ice.html">Ice</a></li>
+    <li><a href="galleria.html">Galleria</a></li>
+    <li><a href="live.html">Live</a></li>
+  </ul>
+  <a class="pill mag" href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Ascolta <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg></span></a>
+</nav>
+
+<main>
+<!-- 01 HERO -->
+<section id="hero" data-cfg="hero" data-t="Intro">
+  <div class="wrap top">
+    <div>
+      <h1 class="reveal">
+        <span class="line"><span>Drill che</span></span>
+        <span class="line"><span>senti <em>addosso</em></span></span>
+        <span class="line"><span>come una catena.</span></span>
+      </h1>
+      <p class="sub fade">Da San Siro al resto d'Europa. Il blu non è un colore, è una firma.</p>
+      <a class="pill mag fade" href="#tracks">Premi play <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg></span></a>
+    </div>
+    <div class="stats fade">
+      <a class="stat" href="musica.html" data-cur="Musica"><div class="n">06</div><div class="t">Progetti</div></a>
+      <a class="stat" href="storia.html" data-cur="Storia"><div class="n">7oo</div><div class="t">Seven</div></a>
+      <a class="stat" href="storia.html" data-cur="Storia"><div class="n">'20</div><div class="t">Debutto</div></a>
+    </div>
+  </div>
+  <div class="corner c1 fade"><i></i>Scroll ↓<br>Clicca la stella</div>
+  <div class="corner c2 fade">45.478°N<br>9.124°E</div>
+  <div class="giant" id="giant" aria-label="Rondodasosa"></div>
+</section>
+
+<!-- 02 MANIFESTO -->
+<div class="scene" id="manifesto" data-cfg="manifesto" data-t="Storia">
+  <div class="stick"><div class="wrap">
+    <p id="mtext">Cresciuto a *San *Siro, dentro la *Seven *7oo. Ha portato la drill di Milano oltre il confine: Central Cee, Lazza, Capo Plaza, NLE Choppa. Il *blu è la firma. La *catena è il racconto.</p>
+  </div>
+  <div class="foot wrap"><span>Scorri per leggere</span><span>2020 → oggi</span></div>
+  </div>
+</div>
+
+<!-- ALBUM SCENE: Giovane Rondo — the cover assembles from flying shards -->
+<div class="scene ascene" id="s-giovane" data-mode="shatter" data-cfg="crate" data-t="Giovane Rondo" style="--len:300vh">
+  <div class="stick">
+    <div class="aw aw1" aria-hidden="true">Giovane</div><div class="aw aw2" aria-hidden="true">Rondo</div>
+    <div class="shat" role="img" aria-label="Copertina di Giovane Rondo"><i style="--x:0;--y:0"></i><i style="--x:1;--y:0"></i><i style="--x:2;--y:0"></i><i style="--x:3;--y:0"></i><i style="--x:0;--y:1"></i><i style="--x:1;--y:1"></i><i style="--x:2;--y:1"></i><i style="--x:3;--y:1"></i><i style="--x:0;--y:2"></i><i style="--x:1;--y:2"></i><i style="--x:2;--y:2"></i><i style="--x:3;--y:2"></i><i style="--x:0;--y:3"></i><i style="--x:1;--y:3"></i><i style="--x:2;--y:3"></i><i style="--x:3;--y:3"></i></div>
+    <div class="acap wrap"><div><h3>Giovane Rondo</h3><p>15 ottobre 2020. Sette tracce, il primo album: con Capo Plaza su SLATT, Shiva su YOUNGSHIT, Vale Pain e Abby 6ix su SOUTHSIDE.</p></div><div class="abtn"><a class="pill mag" href="musica.html#giovane-rondo" data-cur="Apri">Apri l'album <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill ghost mag" href="https://music.apple.com/it/album/giovane-rondo/1535078561" target="_blank" rel="noopener">Apple Music <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></div>
+    <div class="tick" aria-hidden="true"><div>GIOVANE RONDO ✦ YOUNGSHIT ✦ TRAP ✦ SLATT ✦ BABY ✦ SOUTHSIDE ✦ DOLORE ✦ GIOVANE RONDO ✦ YOUNGSHIT ✦ TRAP ✦ SLATT ✦ BABY ✦ SOUTHSIDE ✦ DOLORE ✦ GIOVANE RONDO ✦ YOUNGSHIT ✦ TRAP ✦ SLATT ✦ BABY ✦ SOUTHSIDE ✦ DOLORE ✦ GIOVANE RONDO ✦ YOUNGSHIT ✦ TRAP ✦ SLATT ✦ BABY ✦ SOUTHSIDE ✦ DOLORE</div></div>
+  </div>
+</div>
+
+<!-- 03 EXPAND -->
+<div class="scene" id="expand" data-cfg="expand" data-t="Trenches Baby">
+  <div class="stick">
+    <div id="xcard"><img src="covers/trenches-baby.jpg" alt="Copertina Trenches Baby"></div>
+    <div class="float" data-x="12" data-y="22" data-s="1.4"><img src="covers/giovane-rondo.jpg" alt=""></div>
+    <div class="float" data-x="80" data-y="20" data-s="0.9"><img src="covers/molly.jpg" alt=""></div>
+    <div class="float" data-x="8" data-y="66" data-s="1.1"><img src="covers/san-siro.jpg" alt=""></div>
+    <div class="float" data-x="86" data-y="64" data-s="1.6"><img src="covers/motivation.jpg" alt=""></div>
+    <div class="float" data-x="30" data-y="84" data-s="0.7"><img src="media/star-pendant.jpg" alt=""></div>
+    <div class="float" data-x="64" data-y="86" data-s="1.2"><img src="covers/blue-tape.jpg" alt=""></div>
+    <div class="xt" id="xt1">Trenches</div>
+    <div class="xt" id="xt2"><i>baby</i></div>
+    <div id="xcap" class="wrap">
+      <p>4 novembre 2022. 17 tracce, i palloncini blu e i feat. con Lazza, Capo Plaza, Ghali, Rose Villain, Gazo e Russ Millions.</p>
+      <a class="pill mag" href="https://music.apple.com/it/album/1651393935" target="_blank" rel="noopener">Ascolta l'album <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+  </div>
+</div>
+
+<!-- 04 DISCOGRAPHY -->
+<div class="scene" id="disco" data-cfg="disco" data-t="Discografia">
+  <div class="stick">
+    <div class="dhead"><div class="wrap">
+      <div>      <h2 class="h-xl" style="font-size:clamp(36px,5vw,84px);margin-top:18px">Sei <i>capitoli</i></h2></div>
+      <span class="label" style="opacity:.6">Scorri →</span>
+    </div></div>
+    <div id="htrack"></div>
+    <div id="dbar"><div class="wrap"><span id="dnum">01</span><div class="rail"><i id="drail"></i></div><span>06</span></div></div>
+  </div>
+</div>
+
+<!-- 05 RED & BLUE -->
+<div class="scene" id="redblue" data-cfg="redblue" data-t="Red &amp; Blue">
+  <div class="stick">
+    <div id="rpanel"><div id="rred"></div><img id="rbimg" src="media/chain-redblue.webp" alt=""><div id="bpanel"></div><video id="rbvid" src="media/redblue.mp4" muted loop playsinline preload="metadata"></video></div>
+    <div class="rb" id="rb1"><span class="rbw"><span style="--i:0">R</span><span style="--i:1">E</span><span style="--i:2">D</span><span style="--i:3">&nbsp;</span><span style="--i:4">&amp;</span></span></div>
+    <div class="rb" id="rb2">Blue</div>
+    <div id="rbcap" class="wrap">
+      <div class="rbps"><p id="rbp1">Novembre 2023: Rondodasosa e Artie 5ive pubblicano RED&amp;BLUE, poi l'album MOTIVATION 4 THE STREETZ. Il rosso incontra il blu.</p><p id="rbp2">Poi le strade si dividono: a Real Talk Rondo dissa Artie 5ive. Il rosso esce di scena, resta il blu.</p></div>
+      <a class="pill mag" href="https://music.apple.com/it/album/1719355323" target="_blank" rel="noopener">Ascolta <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+  </div>
+</div>
+
+
+<!-- ALBUM SCENE: Blue Tape — iris opens on the cover, the record slides out and spins -->
+<div class="scene ascene" id="s-bluetape" data-mode="iris" data-cfg="crate" data-t="Blue Tape" style="--len:300vh">
+  <div class="stick">
+    <div class="bt-word" aria-hidden="true"><span data-w="BLUE">BLUE</span><span data-w="TAPE">TAPE</span></div>
+    <div class="bt-stage">
+      <div class="bt-vinyl" aria-hidden="true"><i style="background-image:url(covers/blue-tape.jpg)"></i></div>
+      <div class="bt-cover"><img src="covers/blue-tape.jpg" alt="Copertina di Blue Tape"></div>
+    </div>
+    <ol class="bt-list" aria-label="Tracce di Blue Tape"><li style="--i:0"><span>01</span>TOWN</li><li style="--i:1"><span>02</span>GOOD DAY FOR KILL SOMEBODY</li><li style="--i:2"><span>03</span>2+2</li><li style="--i:3"><span>04</span>ADDERALL</li><li style="--i:4"><span>05</span>2016</li><li style="--i:5"><span>06</span>GANGSTA LIFE</li><li style="--i:6"><span>07</span>DON'T CRY</li><li style="--i:7"><span>08</span>DOPPIO TAGLIO</li><li style="--i:8"><span>09</span>MOTIVATION</li><li style="--i:9"><span>10</span>GET BACK</li><li style="--i:10"><span>11</span>SRT</li><li style="--i:11"><span>12</span>HUSTLER</li><li style="--i:12"><span>13</span>TIMBERLAND BLUE</li></ol>
+    <div class="acap wrap"><div><h3>Blue Tape</h3><p>4 aprile 2024. Tredici tracce, solo lui: da TOWN a TIMBERLAND BLUE, il blu diventa un mixtape.</p></div><div class="abtn"><a class="pill mag" href="musica.html#blue-tape" data-cur="Apri">Apri l'album <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill ghost mag" href="https://music.apple.com/it/album/blue-tape/1735826506" target="_blank" rel="noopener">Apple Music <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></div>
+  </div>
+</div>
+
+<!-- his cars, from the Milan press: a black Dodge (Il Giorno, Feb 2024 — Blue Tape with "SRT" came out two months later), then a Jeep Grand Cherokee (MAM-e, Nov 2026). one drives in, leaves, the next arrives -->
+<div class="scene ascene" id="s-srt" data-mode="drive" data-cfg="crate" data-t="Le sue auto" style="--len:340vh">
+  <div class="stick">
+    <div class="srt-word w1" aria-hidden="true">SRT</div><div class="srt-word w2" aria-hidden="true">JEEP</div>
+    <div class="srt-road" aria-hidden="true"></div>
+    <div class="srt-car c1"><img src="media/challenger.jpg?v=2" alt="Illustrazione: Dodge Challenger SRT blu con fiamme nere, di profilo"><i class="srt-light" aria-hidden="true"></i></div>
+    <div class="srt-car c2"><img src="media/trackhawk.jpg?v=2" alt="Illustrazione: Jeep Grand Cherokee Trackhawk nera con grafiche blu, di profilo"><i class="srt-light" aria-hidden="true"></i></div>
+    <div class="acap wrap k1"><div><h3>Challenger SRT</h3><p>Davanti blu elettrico, dietro nero opaco, con le fiamme che separano i due colori su portiere e tetto. Le foto girano su TikTok a dicembre 2023; pochi mesi dopo esce Blue Tape, con la traccia SRT. Immagine ricostruita dalle foto.</p></div><div class="abtn"><button class="pill mag" id="srtPlay" type="button" data-cur="Play">Ascolta SRT <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg></span></button><a class="pill ghost mag" href="https://music.apple.com/it/album/srt/1735826506" target="_blank" rel="noopener">Apple Music <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></div>
+    <div class="acap wrap k2"><div><h3>Grand Cherokee Trackhawk</h3><p>Nera, con la testa di falco disegnata a linee blu sulla fiancata, una fascia blu su cofano e tetto e la targa RONDO. Wrap firmato 2020 Auto Dettagli. Immagine ricostruita dalle foto.</p></div></div>
+  </div>
+</div>
+
+<!-- ALBUM SCENE: MATTIA — the cover turns in like blinds, the name drops letter by letter -->
+<div class="scene ascene" id="s-mattia" data-mode="blinds" data-cfg="crate" data-t="Mattia" style="--len:300vh">
+  <div class="stick">
+    <div class="mt-name" aria-hidden="true"><span style="--i:0">M</span><span style="--i:1">A</span><span style="--i:2">T</span><span style="--i:3">T</span><span style="--i:4">I</span><span style="--i:5">A</span></div>
+    <div class="blinds" role="img" aria-label="Copertina di MATTIA"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i><i style="--k:8"></i><i style="--k:9"></i><i style="--k:10"></i><i style="--k:11"></i></div>
+    <div class="mt-side"><b>La M</b><span>Sulla copertina c'è la stessa M del suo pendente: il logo NY capovolto.</span><a href="ice.html" data-cur="Guarda">Guarda il pendente →</a></div>
+    <div class="acap wrap"><div><h3>MATTIA</h3><p>Settembre 2025. Quindici tracce col suo vero nome in copertina: WELCOME TO MYLAN, WHIGGA con Guè, DUOMO, OTTOBRE con ayo ally.</p></div><div class="abtn"><a class="pill mag" href="musica.html#mattia" data-cur="Apri">Apri l'album <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill ghost mag" href="https://music.apple.com/it/album/mattia/1837645438" target="_blank" rel="noopener">Apple Music <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></div>
+  </div>
+</div>
+
+<!-- ALBUM SCENE: MATTIA 7 — fly through seven frames, one for each new track -->
+<div class="scene ascene" id="s-mattia7" data-mode="tunnel" data-cfg="crate" data-t="Mattia 7" style="--len:340vh">
+  <div class="stick">
+    <div class="m7-seven" aria-hidden="true">7</div>
+    <div class="m7-tun" aria-hidden="true"><div class="m7-f" style="--i:0"><img src="covers/mattia7.jpg" alt="" loading="lazy"><b>01</b><span>HARLEM FREESTYLE</span></div><div class="m7-f" style="--i:1"><img src="covers/mattia7.jpg" alt="" loading="lazy"><b>02</b><span>ZACK & CODY</span></div><div class="m7-f" style="--i:2"><img src="covers/mattia7.jpg" alt="" loading="lazy"><b>03</b><span>SKI SKI</span></div><div class="m7-f" style="--i:3"><img src="covers/mattia7.jpg" alt="" loading="lazy"><b>04</b><span>IDGAF</span></div><div class="m7-f" style="--i:4"><img src="covers/mattia7.jpg" alt="" loading="lazy"><b>05</b><span>FLOW</span></div><div class="m7-f" style="--i:5"><img src="covers/mattia7.jpg" alt="" loading="lazy"><b>06</b><span>LATINA</span></div><div class="m7-f" style="--i:6"><img src="covers/mattia7.jpg" alt="" loading="lazy"><b>07</b><span>CHANCE</span></div></div>
+    <div class="acap wrap"><div><h3>MATTIA 7</h3><p>7 febbraio 2026. La versione estesa di MATTIA: 22 tracce, sette inedite, da HARLEM FREESTYLE a CHANCE.</p></div><div class="abtn"><a class="pill mag" href="musica.html#mattia7" data-cur="Apri">Apri l'album <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill ghost mag" href="https://music.apple.com/it/album/mattia-7/1874754759" target="_blank" rel="noopener">Apple Music <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></div>
+  </div>
+</div>
+
+<!-- 06 ICE: grillz + pendants (photos from @rondodasosa on Instagram) -->
+<div class="scene" id="ice" data-cfg="ice" data-t="Ice">
+  <div class="stick">
+    <div class="itxt">
+      <div class="iword" style="margin-top:22px">
+        <span class="on" data-i="0">Grillz<br><i>d'argento</i></span>
+        <span data-i="1">SSG<br><i>× Reebok</i></span>
+        <span data-i="2">New<br><i>York</i></span>
+      </div>
+      <p class="idesc" id="idesc">Sorriso d'argento sotto gli occhiali scuri, la mano tatuata a scheletro davanti alla bocca.</p>
+      <div class="icount"><span id="inum">01</span><i><b id="ibar"></b></i><span>03</span></div>
+    </div>
+    <div></div>
+    <div id="icard">
+      <img src="media/ig-grillz.jpg" alt="Rondodasosa con i grillz" style="opacity:1">
+      <img src="media/ig-grillz-zoom.jpg" alt="Primo piano dei grillz">
+      <img src="media/ig-pendant-ssg.jpg" alt="Pendente iced SSG con logo Reebok">
+      <img src="media/ig-ny.jpg" alt="Rondodasosa con cappello NY iced">
+      <div class="shine" id="ishine"></div>
+      <span class="spark" style="left:44%;top:48%"></span><span class="spark" style="left:30%;top:56%"></span><span class="spark" style="left:58%;top:40%"></span>
+      <span class="spark" style="left:52%;top:62%"></span><span class="spark" style="left:36%;top:38%"></span>
+      <span class="tag" id="itag">@rondodasosa — Instagram</span>
+    </div>
+  </div>
+</div>
+
+<!-- 06b RING: covers and photos on a 3D carousel, turned by scroll and drag -->
+<section id="ring" class="scene" data-cfg="crate" data-t="Il cerchio" aria-label="Album e foto in un anello 3D">
+  <div class="rsticky">
+    <div class="rhead wrap"><h2>Sei album, <i>un solo giro.</i></h2><p>Scorri o trascina per far girare l'anello. Ogni copertina apre l'album, ogni foto la galleria.</p></div>
+    <div class="rstage" id="rstage"><div class="rring" id="rring">
+      <a class="rcard" href="musica.html#giovane-rondo" data-cur="Apri"><img src="covers/giovane-rondo.jpg" alt="Copertina di Giovane Rondo" loading="lazy"><span><b>Giovane Rondo</b><em>Album · 2020</em></span></a>
+      <a class="rcard ig" href="galleria.html#ig-ny" data-cur="Guarda"><img src="media/ig-ny.jpg" alt="La M, foto da Instagram" loading="lazy"><span><b>La M</b><em>@rondodasosa</em></span></a>
+      <a class="rcard" href="musica.html#trenches-baby" data-cur="Apri"><img src="covers/trenches-baby.jpg" alt="Copertina di Trenches Baby" loading="lazy"><span><b>Trenches Baby</b><em>Album · 2022</em></span></a>
+      <a class="rcard ig" href="galleria.html#ig-grillz" data-cur="Guarda"><img src="media/ig-grillz.jpg" alt="Grillz, foto da Instagram" loading="lazy"><span><b>Grillz</b><em>@rondodasosa</em></span></a>
+      <a class="rcard" href="musica.html#motivation" data-cur="Apri"><img src="covers/motivation.jpg" alt="Copertina di Motivation 4 the Streetz" loading="lazy"><span><b>Motivation 4 the Streetz</b><em>Album · 2023</em></span></a>
+      <a class="rcard ig" href="galleria.html#ig-bw-chain" data-cur="Guarda"><img src="media/ig-bw-chain.jpg" alt="Free Samy, foto da Instagram" loading="lazy"><span><b>Free Samy</b><em>@rondodasosa</em></span></a>
+      <a class="rcard" href="musica.html#blue-tape" data-cur="Apri"><img src="covers/blue-tape.jpg" alt="Copertina di Blue Tape" loading="lazy"><span><b>Blue Tape</b><em>Album · 2024</em></span></a>
+      <a class="rcard ig" href="galleria.html#ig-pendant-ssg" data-cur="Guarda"><img src="media/ig-pendant-ssg.jpg" alt="SSG × Reebok, foto da Instagram" loading="lazy"><span><b>SSG × Reebok</b><em>@rondodasosa</em></span></a>
+      <a class="rcard" href="musica.html#mattia" data-cur="Apri"><img src="covers/mattia.jpg" alt="Copertina di Mattia" loading="lazy"><span><b>Mattia</b><em>Album · 2025</em></span></a>
+      <a class="rcard ig" href="galleria.html#ig-sansiro" data-cur="Guarda"><img src="media/ig-sansiro.jpg" alt="San Siro, foto da Instagram" loading="lazy"><span><b>San Siro</b><em>@rondodasosa</em></span></a>
+      <a class="rcard" href="musica.html#mattia7" data-cur="Apri"><img src="covers/mattia7.jpg" alt="Copertina di Mattia 7" loading="lazy"><span><b>Mattia 7</b><em>Album · 2026</em></span></a>
+      <a class="rcard ig" href="galleria.html#ig-buckle" data-cur="Guarda"><img src="media/ig-buckle.jpg" alt="Dettagli, foto da Instagram" loading="lazy"><span><b>Dettagli</b><em>@rondodasosa</em></span></a>
+    </div></div>
+    <div class="rfloor" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- 07 NUMBERS + FEATS -->
+<section id="numbers" data-cfg="numbers" data-t="Numeri">
+  <div class="npend" id="npend"><img src="media/star-pendant.jpg" alt="Ciondolo a stella con il 7"></div>
+  <div class="wrap">
+    <h2 class="h-xl reveal" style="margin-top:22px"><span class="line"><span>Anelli della</span></span><span class="line"><span><i>stessa</i> catena.</span></span></h2>
+    <div class="ngrid">
+      <div class="ncell fade"><div class="n"><span class="cnt" data-to="6" data-pad="2">00</span></div><div class="t">Album &amp; mixtape</div></div>
+      <div class="ncell fade"><div class="n"><span class="cnt" data-to="50">0</span><sup>+</sup></div><div class="t">Uscite su Apple Music</div></div>
+      <div class="ncell fade"><div class="n"><span class="cnt" data-to="2020" data-from="1990">1990</span></div><div class="t">Giovane Rondo</div></div>
+      <div class="ncell fade"><div class="n"><span class="cnt" data-to="22">0</span></div><div class="t">Tracce su Mattia 7</div></div>
+    </div>
+  </div>
+  <div class="feats" aria-label="Collaborazioni">
+    <div class="frow" data-dir="-1"><a href="https://music.apple.com/it/search?term=rondodasosa%20Central%20Cee" target="_blank" rel="noopener" data-cur="Ascolta"><span>Central Cee</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Lazza" target="_blank" rel="noopener" data-cur="Ascolta"><span>Lazza</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Capo%20Plaza" target="_blank" rel="noopener" data-cur="Ascolta"><span>Capo Plaza</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20NLE%20Choppa" target="_blank" rel="noopener" data-cur="Ascolta"><span>NLE Choppa</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Guè" target="_blank" rel="noopener" data-cur="Ascolta"><span>Guè</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Ghali" target="_blank" rel="noopener" data-cur="Ascolta"><span>Ghali</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Tony%20Effe" target="_blank" rel="noopener" data-cur="Ascolta"><span>Tony Effe</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Central%20Cee" target="_blank" rel="noopener" data-cur="Ascolta"><span>Central Cee</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Lazza" target="_blank" rel="noopener" data-cur="Ascolta"><span>Lazza</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Capo%20Plaza" target="_blank" rel="noopener" data-cur="Ascolta"><span>Capo Plaza</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20NLE%20Choppa" target="_blank" rel="noopener" data-cur="Ascolta"><span>NLE Choppa</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Guè" target="_blank" rel="noopener" data-cur="Ascolta"><span>Guè</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Ghali" target="_blank" rel="noopener" data-cur="Ascolta"><span>Ghali</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Tony%20Effe" target="_blank" rel="noopener" data-cur="Ascolta"><span>Tony Effe</span></a></div>
+    <div class="frow o" data-dir="1"><a href="https://music.apple.com/it/search?term=rondodasosa%20Rose%20Villain" target="_blank" rel="noopener" data-cur="Ascolta"><span>Rose Villain</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Russ%20Millions" target="_blank" rel="noopener" data-cur="Ascolta"><span>Russ Millions</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Tion%20Wayne" target="_blank" rel="noopener" data-cur="Ascolta"><span>Tion Wayne</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Baby%20Gang" target="_blank" rel="noopener" data-cur="Ascolta"><span>Baby Gang</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Artie%205ive" target="_blank" rel="noopener" data-cur="Ascolta"><span>Artie 5ive</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20tha%20Supreme" target="_blank" rel="noopener" data-cur="Ascolta"><span>tha Supreme</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Simba%20La%20Rue" target="_blank" rel="noopener" data-cur="Ascolta"><span>Simba La Rue</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Rose%20Villain" target="_blank" rel="noopener" data-cur="Ascolta"><span>Rose Villain</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Russ%20Millions" target="_blank" rel="noopener" data-cur="Ascolta"><span>Russ Millions</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Tion%20Wayne" target="_blank" rel="noopener" data-cur="Ascolta"><span>Tion Wayne</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Baby%20Gang" target="_blank" rel="noopener" data-cur="Ascolta"><span>Baby Gang</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Artie%205ive" target="_blank" rel="noopener" data-cur="Ascolta"><span>Artie 5ive</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20tha%20Supreme" target="_blank" rel="noopener" data-cur="Ascolta"><span>tha Supreme</span></a><a href="https://music.apple.com/it/search?term=rondodasosa%20Simba%20La%20Rue" target="_blank" rel="noopener" data-cur="Ascolta"><span>Simba La Rue</span></a></div>
+  </div>
+</section>
+
+<!-- 07 TOUCH -->
+<section id="touch" data-cfg="touch" data-t="Blue Tape">
+  <div class="wrap tgrid">
+    <div class="surface fade" id="surface" data-cur="Tocca">
+      <img src="covers/blue-tape.jpg" alt="Copertina Blue Tape">
+      <img class="reveal" src="covers/mattia7.jpg" alt="Copertina Mattia 7">
+      <span class="tag">BLUE TAPE — 2024</span><span class="tag r">MATTIA 7 — 2026</span>
+    </div>
+    <div>
+      <h2 class="h-xl reveal" style="margin-top:22px"><span class="line"><span>Passa</span></span><span class="line"><span><i>sopra.</i></span></span></h2>
+      <p class="fade">La pelliccia blu di Blue Tape nasconde la maschera di MATTIA 7. Muovi il cursore (o il dito) sulla copertina per scoprire cosa c'è sotto.</p>
+      <a class="pill mag fade" href="https://music.apple.com/it/album/1874754759" target="_blank" rel="noopener">Ascolta Mattia 7 <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 08 TRACKS -->
+<section id="tracks" data-cfg="tracks" data-t="Tracce">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h-xl reveal"><span class="line"><span>Premi</span></span><span class="line"><span><i>play.</i></span></span></h2>
+      <p class="fade">Le hit, i feat. con Central Cee e Lazza, gli ultimi singoli. Clicca una riga per sentire l'anteprima: la catena pulsa con la musica.</p>
+    </div>
+    <div class="tlayout">
+      <ul class="tlist" id="tlist"></ul>
+      <aside class="now fade" id="now">
+        <div class="cover"><img id="npImg" src="covers/trenches-baby.jpg" alt=""></div>
+        <div class="np" id="npState">Pronto</div>
+        <div class="nt" id="npTitle">Scegli una traccia</div>
+        <div class="na" id="npAlbum">Rondodasosa</div>
+        <a class="am" id="npLink" href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Apri su Apple Music ↗</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- EXPLORE -->
+<section id="explore" data-cfg="tracks" data-t="Esplora">
+  <div class="wrap">
+    <h2 class="h-xl reveal" style="margin-top:22px"><span class="line"><span>Tutto</span></span><span class="line"><span><i>di lui.</i></span></span></h2>
+    <ul class="xl">
+      <li><a href="storia.html" data-img="covers/giovane-rondo.jpg" data-cur="Entra"><span class="n">01</span><span class="t">La storia</span><span class="d">Dal 2002 a San Siro 2027, nel tunnel del tempo</span></a></li>
+      <li><a href="musica.html" data-img="covers/trenches-baby.jpg" data-cur="Entra"><span class="n">02</span><span class="t">Musica</span><span class="d">Sei vinili, 91 tracce da ascoltare</span></a></li>
+      <li><a href="feat.html" data-img="covers/trenches-baby.jpg" data-cur="Entra"><span class="n">03</span><span class="t">Feat.</span><span class="d">56 artisti in una costellazione</span></a></li>
+      <li><a href="ice.html" data-img="media/m-front.jpg" data-cur="Entra"><span class="n">04</span><span class="t">Ice</span><span class="d">La catena Cesana × Rondo in 3D</span></a></li>
+      <li><a href="galleria.html" data-img="media/ig-grillz.jpg" data-cur="Entra"><span class="n">05</span><span class="t">Galleria</span><span class="d">Una parete infinita di foto</span></a></li>
+      <li><a href="live.html" data-img="media/ig-sansiro.jpg" data-cur="Entra"><span class="n">06</span><span class="t">San Siro 2027</span><span class="d">Accendi la tua torcia</span></a></li>
+    </ul>
+  </div>
+</section>
+<div id="xprev" aria-hidden="true"><img alt=""></div>
+
+<!-- 09 FINALE -->
+<section id="finale" data-cfg="finale" data-t="Seven 7oo">
+  <div class="wrap fgrid">
+    <div>
+      <h2 class="h-xl reveal" style="margin-top:24px">
+        <span class="line"><span>San Siro</span></span>
+        <span class="line"><span><i>non</i> dorme.</span></span>
+      </h2>
+      <p class="fade">Prendi il pass, tiralo, lancialo. Poi vai ad ascoltare tutta la discografia.</p>
+      <div class="fade" style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="pill mag" href="https://music.apple.com/it/artist/rondodasosa/1493411752" target="_blank" rel="noopener">Apple Music <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <a class="pill mag" href="https://open.spotify.com/search/rondodasosa" target="_blank" rel="noopener">Spotify <span class="dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+    <div class="badge-stage" id="stage">
+      <svg id="rope"><path id="ropePath" fill="none" stroke="#0b0d16" stroke-width="14" stroke-linecap="round"/><path id="ropePath2" fill="none" stroke="rgb(80,220,255)" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/></svg>
+      <div id="badge" data-cur="Tira" tabindex="0" role="button" aria-label="Pass Seven 7oo: trascinalo, oppure premi Invio o le frecce per farlo oscillare">
+        <div class="clip"></div>
+        <div class="card2">
+          <div class="hole"></div>
+          <div class="photo"><img src="covers/blue-tape.jpg" alt="Copertina Blue Tape"></div>
+          <div class="bname">Rondo<br>dasosa</div>
+          <div class="brow"><span>Seven 7oo</span><span>All access</span></div>
+          <div class="bar2"></div>
+        </div>
+      </div>
+      <div class="drag">← trascina il pass (o usa le frecce)</div>
+    </div>
+  </div>
+  <footer>
+    <div class="wrap frow2">
+      <span>Fan site non ufficiale — copertine e anteprime © rispettivi proprietari, via Apple Music</span>
+      <span><a href="#hero">Torna su ↑</a></span>
+    </div>
+    <div class="giant" id="fgiant" aria-hidden="true"></div>
+  </footer>
+</section>
+</main>
+
+<script src="tracks.js?v=2"></script>
+<script src="assets/transition.js?v=63"></script>
+<script src="assets/sparkle.js?v=63"></script>
+<script>
+(function(){const pv=document.getElementById('xprev'),im=pv.querySelector('img');let x=0,y=0,cx=0,cy=0;
+document.querySelectorAll('.xl a').forEach(a=>{a.addEventListener('pointerenter',()=>{im.src=a.dataset.img;pv.classList.add('on')});a.addEventListener('pointerleave',()=>pv.classList.remove('on'))});
+addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY});(function l(){cx+=(x-cx)*.15;cy+=(y-cy)*.15;pv.style.left=cx+'px';pv.style.top=cy+'px';requestAnimationFrame(l)})();})();
+</script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}
+</script>
+
+<!-- ================= UI + SCROLL ENGINE ================= -->
+<script>
+const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const ss=(a,b,x)=>{x=clamp((x-a)/(b-a));return x*x*(3-2*x)};
+const eo=x=>1-Math.pow(1-x,4);
+const _q={}; const $=s=>_q[s]||(_q[s]=document.querySelector(s)), $$=s=>[...document.querySelectorAll(s)];
+
+/* ---------- discography cards ---------- */
+const ALBUMS=[
+  {t:'Giovane Rondo',y:'2020',k:'Mixtape · 7 tracce',img:'giovane-rondo',id:1535078561},
+  {t:'Trenches Baby',y:'2022',k:'Album · 17 tracce',img:'trenches-baby',id:1651393935,tall:1},
+  {t:'Motivation 4 the Streetz',y:'2023',k:'w/ Artie 5ive · 17',img:'motivation',id:1719355323},
+  {t:'Blue Tape',y:'2024',k:'Mixtape · 13 tracce',img:'blue-tape',id:1735826506,tall:1},
+  {t:'Mattia',y:'2025',k:'Album · 15 tracce',img:'mattia',id:1837645438},
+  {t:'Mattia 7',y:'2026',k:'Album · 22 tracce',img:'mattia7',id:1874754759,tall:1},
+];
+$('#htrack').innerHTML=ALBUMS.map((a,i)=>`
+  <a class="dcard ${a.tall?'tall':''}" href="musica.html#${a.img}" data-cur="Apri" style="margin-top:${a.tall?'-8vh':'10vh'}">
+    <span class="no">0${i+1}</span>
+    <div class="ph"><img src="covers/${a.img}.jpg" alt="Copertina ${a.t}"><span class="go"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+    <div class="meta"><h3>${a.t}</h3><span>${a.y} · ${a.k}</span></div>
+  </a>`).join('');
+
+/* ---------- manifesto words ---------- */
+const mt=$('#mtext');
+mt.innerHTML=mt.textContent.trim().split(/\s+/).map(w=>w.startsWith('*')?`<span class="w b">${w.slice(1)}</span>`:`<span class="w">${w}</span>`).join(' ');
+const words=$$('#mtext .w');
+
+/* ---------- giant wordmarks ---------- */
+$$('.giant').forEach(el=>el.innerHTML='<b class="gw">'+[...'RONDODASOSA'].map((c,i)=>`<span style="transition-delay:${.04*i}s">${c}</span>`).join('')+'</b>');
+function fitGiant(){$$('.giant').forEach(g=>{g.style.fontSize='100px';const pad=parseFloat(getComputedStyle(g).paddingLeft)*2;g.style.fontSize=(100*(g.clientWidth-pad)/g.querySelector('.gw').offsetWidth)+'px'})}
+fitGiant(); addEventListener('resize',fitGiant); document.fonts?.ready.then(fitGiant);
+
+/* ---------- tracks ---------- */
+const order=['TRENCHES BABY','MOVIE (feat. Central Cee)','BLUE CHEESE (feat. Lazza)','DUBAI','NEW YORK','RED&BLUE','TOWN','ADDERALL','WELCOME TO MYLAN','AL PACINO','DUOMO','SLATT (feat. Capo Plaza)'];
+const TR=order.map(n=>TRACKS.find(t=>t.t===n)).filter(Boolean);
+const tlist=$('#tlist');
+tlist.innerHTML=TR.map((t,i)=>`
+  <li class="trow fade" data-i="${i}" data-cur="Play" style="transition-delay:${i*.04}s">
+    <span class="no">${String(i+1).padStart(2,'0')}</span>
+    <img src="${t.c}" alt="" loading="lazy">
+    <div><div class="tt">${t.t}</div><div class="al">${t.al.replace(' - Single','')} · ${t.a}</div></div>
+    <span class="y">${t.y}</span>
+    <button class="play" aria-label="Riproduci ${t.t}"><span class="ico"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8L10.2 6z" fill="currentColor"/></svg></span><span class="eq"><i></i><i></i><i></i></span></button>
+    <i class="prog"></i>
+  </li>`).join('');
+const audio=new Audio(); audio.volume=.8;
+let cur=-1; const rows=[...tlist.children];
+function playTrack(i){
+  if(i===cur&&!audio.paused){audio.pause();return}
+  if(i!==cur){
+    rows.forEach(r=>{r.classList.remove('on');r.querySelector('.prog').style.width=0});
+    cur=i; const t=TR[i]; audio.src=t.p;
+    const img=$('#npImg'); img.style.opacity=0; img.style.filter='blur(10px)';
+    setTimeout(()=>{img.onload=()=>{img.style.opacity=1;img.style.filter='none'};img.src=t.c.replace('300x300','600x600')},250);
+    $('#npTitle').textContent=t.t; $('#npAlbum').textContent=t.al.replace(' - Single','')+' · '+t.y; $('#npLink').href=t.u;
+  }
+  audio.play().catch(()=>{});
+}
+audio.addEventListener('play',()=>{rows[cur]?.classList.add('on');$('#npState').textContent='● In riproduzione — anteprima';$('#now').classList.add('playing');window.audioOn=1});
+audio.addEventListener('pause',()=>{rows[cur]?.classList.remove('on');$('#npState').textContent='In pausa';$('#now').classList.remove('playing');window.audioOn=0});
+audio.addEventListener('ended',()=>playTrack((cur+1)%TR.length));
+audio.addEventListener('error',()=>{rows[cur]?.classList.remove('on');$('#now').classList.remove('playing');window.audioOn=0;
+  $('#npState').textContent='Anteprima non disponibile: aprila su Apple Music';});
+audio.addEventListener('timeupdate',()=>{if(rows[cur])rows[cur].querySelector('.prog').style.width=(audio.currentTime/(audio.duration||30)*100)+'%'});
+rows.forEach(r=>r.addEventListener('click',()=>playTrack(+r.dataset.i)));
+
+/* ---------- reveals + counters ---------- */
+function countUp(el){const to=+el.dataset.to,from=+(el.dataset.from||0),pad=+(el.dataset.pad||0),t0=performance.now();
+  (function f(t){const p=clamp((t-t0)/1400);el.textContent=String(Math.round(from+(to-from)*eo(p))).padStart(pad,'0');if(p<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('.cnt').forEach(countUp)}),{threshold:.15});
+function armReveals(){$$('.reveal,.fade,#fgiant').forEach(el=>{if(!el.closest('#hero'))io.observe(el)})}
+
+/* ---------- album scenes: one signature motion per album, driven by scroll ---------- */
+(function(){const AS=[...document.querySelectorAll('.ascene')];if(!AS.length)return;
+  const tot=document.getElementById('hudTot');if(tot)tot.textContent=String(document.querySelectorAll('main > [data-t]').length).padStart(2,'0');
+  const cl=v=>Math.min(1,Math.max(0,v)),ssf=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},eof=x=>1-Math.pow(1-x,4);
+  const R=n=>{const v=Math.sin(n*91.7+13.1)*43758.5;return v-Math.floor(v)};
+  const tiles=[...document.querySelectorAll('#s-giovane .shat i')].map((el,k)=>({el,k,dx:(R(k)-.5)*1800,dy:(R(k+.3)-.5)*1200,dz:600+R(k+.6)*1400,rx:(R(k+.9)-.5)*260,ry:(R(k+1.2)-.5)*260}));
+  const frames=[...document.querySelectorAll('#s-mattia7 .m7-f')];
+  function run(){
+    for(const el of AS){const b=el.getBoundingClientRect();if(b.bottom<-50||b.top>innerHeight+50)continue;
+      const p=REDUCED?1:cl(-b.top/Math.max(1,b.height-innerHeight)),st=el.style,m=el.dataset.mode;
+      if(m==='shatter'){
+        tiles.forEach(t=>{const e=eof(cl((p-.02-t.k*.013)/.42)),r=1-e;t.el.style.transform=`translate3d(${t.dx*r}px,${t.dy*r}px,${t.dz*r}px) rotateX(${t.rx*r}deg) rotateY(${t.ry*r}deg)`;t.el.style.opacity=Math.min(1,e*1.6)});
+        st.setProperty('--ry',((ssf(.55,1,p))*-24)+'deg');st.setProperty('--sc',1+ssf(.55,1,p)*.08);
+        st.setProperty('--a1',(-60+65*eof(ssf(.05,.6,p)))+'%');st.setProperty('--a2',(60-65*eof(ssf(.1,.65,p)))+'%');st.setProperty('--cap',ssf(.55,.75,p));
+      }else if(m==='iris'){
+        const bw=el.querySelector('.bt-word'),k=1-eof(ssf(.03,.3,p));       // BLUE arrives centred and filled, as Red & Blue left it
+        bw.style.transform=`translate(${(innerWidth/2-bw.offsetLeft-bw.offsetWidth/2)*k}px,${(innerHeight/2-bw.offsetTop-bw.firstElementChild.offsetHeight/2)*k}px) scale(${1+k*.3})`;
+        bw.lastElementChild.style.opacity=ssf(.12,.28,p);
+        const ir=ssf(.12,.4,p);st.setProperty('--iris',(ir*72)+'%');st.setProperty('--irisP',ir);
+        st.setProperty('--vx',(ssf(.28,.6,p)*58)+'%');st.setProperty('--vr',(p*1100)+'deg');
+        st.setProperty('--fill','100%');st.setProperty('--fill2',(ssf(.25,.5,p)*100)+'%');
+        st.setProperty('--lp',ssf(.5,.86,p));st.setProperty('--cap',ssf(.6,.8,p));
+      }else if(m==='drive'){                                   // car 1 drives in, holds, drives off; car 2 drives in
+        const c1=el.querySelector('.c1'),c2=el.querySelector('.c2'),in1=eof(ssf(.02,.32,p)),out1=ssf(.46,.6,p),in2=eof(ssf(.55,.82,p));
+        c1.style.setProperty('--cx',((1-in1)*115-out1*130)+'%');c1.style.setProperty('--blur',((1-in1)*14+out1*12)+'px');c1.style.setProperty('--hl',ssf(.28,.36,p)*(1-out1));
+        c2.style.setProperty('--cx',((1-in2)*115)+'%');c2.style.setProperty('--blur',((1-in2)*14)+'px');c2.style.setProperty('--hl',ssf(.78,.86,p));
+        st.setProperty('--spd',1-.85*(in1*(1-out1)+in2));st.setProperty('--wd',ssf(.1,.4,p));
+        el.querySelector('.w1').style.opacity=1-ssf(.45,.55,p);el.querySelector('.w2').style.opacity=ssf(.55,.65,p);
+        el.querySelector('.k1').style.setProperty('--cap',ssf(.3,.4,p)*(1-ssf(.45,.52,p)));el.querySelector('.k2').style.setProperty('--cap',ssf(.82,.92,p));
+      }else if(m==='blinds'){
+        st.setProperty('--np',ssf(0,.38,p));st.setProperty('--bp',ssf(.2,.66,p));st.setProperty('--cap',ssf(.64,.84,p));
+      }else if(m==='tunnel'){
+        const D=Math.max(700,innerHeight*.9),travel=p*(frames.length*D+D*.4);
+        frames.forEach((f,i)=>{const z=-(i+1)*D+travel,fo=cl((z+D*4.5)/(D*1.4))*cl((380-z)/260);
+          f.style.setProperty('--z',z.toFixed(1));f.style.setProperty('--fo',fo.toFixed(3));
+          f.style.setProperty('--sx',(Math.sin(i*1.9+.6)*innerWidth*.24).toFixed(1));f.style.setProperty('--sy',(Math.cos(i*1.9+.6)*innerHeight*.16).toFixed(1))});
+        st.setProperty('--s7',.55+p*.9);st.setProperty('--o7',1-ssf(.8,1,p)*.7);st.setProperty('--cap',ssf(.84,.96,p));
+      }}
+    requestAnimationFrame(run)}
+  run();
+})();
+
+{const b=document.getElementById('srtPlay'),a=new Audio('aud/52d70a9a198b.mp4');
+  b.onclick=()=>{if(a.paused){audio.pause();a.play().catch(()=>{})}else a.pause()};
+  a.onplay=()=>{b.firstChild.textContent='Pausa ';window.audioOn=1};a.onpause=a.onended=()=>{b.firstChild.textContent="Ascolta SRT ";window.audioOn=0};
+  audio.addEventListener('play',()=>a.pause());}
+
+/* ---------- 3D ring: scroll turns it, drag spins it with inertia ---------- */
+(function(){const sec=document.getElementById('ring'),ring=document.getElementById('rring'),stage=document.getElementById('rstage');if(!sec)return;
+  const cards=[...ring.children],N=cards.length;let rot=0,vel=0,drag=false,lx=0,moved=0,extra=0;
+  const lay=()=>{const R=Math.round(ring.offsetWidth/(2*Math.tan(Math.PI/N))*1.08);ring.style.setProperty('--R',R+'px');cards.forEach((c,i)=>c.style.transform=`rotateY(${i*360/N}deg) translateZ(${R}px)`)};lay();addEventListener('resize',lay);
+  stage.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;moved=0;vel=0});
+  addEventListener('pointermove',e=>{if(!drag)return;const d=e.clientX-lx;lx=e.clientX;moved+=Math.abs(d);extra+=d*.25;vel=d*.25});
+  addEventListener('pointerup',()=>{drag=false});
+  stage.addEventListener('click',e=>{if(moved>6){e.preventDefault();e.stopPropagation()}},true);
+  (function f(){const b=sec.getBoundingClientRect(),p=Math.min(1,Math.max(0,-b.top/Math.max(1,b.height-innerHeight)));
+    if(b.bottom>0&&b.top<innerHeight){if(!drag){extra+=vel;vel*=.94}rot=-p*360+extra;
+      ring.style.transform=`translateZ(calc(var(--R) * -1)) rotateX(-8deg) rotateY(${rot}deg)`;
+      cards.forEach((c,i)=>{const a=((i*360/N+rot)%360+360)%360,front=Math.cos(a*Math.PI/180);c.style.setProperty('--f',front.toFixed(3));c.style.zIndex=Math.round(front*100+100)})}
+    requestAnimationFrame(f)})();
+})();
+
+/* ---------- preloader: Gemini intro video (2x speed) + counter ---------- */
+$('#lname').innerHTML=[...'RONDODASOSA'].map((c,i)=>`<span style="animation-delay:${i*.05}s">${c}</span>`).join('');
+(function(){
+  const c=$('#count'),b=$('#lbar'),v=$('#lvid'); let done=false,start=performance.now(),dur=REDUCED?200:5200,began=false;
+  v.classList.add('on'); // poster visible at once, never a black screen
+  const begin=()=>{if(began)return;began=true;start=performance.now();if(!REDUCED&&v.duration)dur=Math.min(5600,v.duration/1.8*1000)};
+  v.addEventListener('playing',begin); setTimeout(begin,2500); // slow network: don't wait forever
+  v.defaultPlaybackRate=1.8; v.playbackRate=1.8; v.play().catch(()=>begin());
+  function tick(now){const p=began?Math.min(1,(now-start)/dur):0,val=Math.round(eo(p)*100);c.textContent=String(val).padStart(3,'0');b.style.width=val+'%';p<1&&!done?requestAnimationFrame(tick):finish()}
+  function finish(){if(done)return;done=true;
+    $('#loader').classList.add('done');setTimeout(()=>{$('#loader').style.display='none';v.pause()},1300);document.body.classList.remove('loading');
+    window.rdsReady=true; window.dispatchEvent(new Event('rds:ready'));
+    setTimeout(()=>{$('#giant').classList.add('in');$$('#hero .reveal,#hero .fade').forEach((el,i)=>setTimeout(()=>el.classList.add('in'),120+i*90));armReveals()},450);
+  }
+  $('#skip').addEventListener('click',finish);
+  requestAnimationFrame(tick); setTimeout(finish,9500);
+})();
+
+/* ---------- smooth scroll ---------- */
+window.lenis=null;
+if(window.Lenis&&!REDUCED){lenis=new Lenis({lerp:.085,smoothWheel:true,wheelMultiplier:.9});(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now())}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=$(a.getAttribute('href'));lenis?lenis.scrollTo(t,{duration:2}):t.scrollIntoView({behavior:'smooth'})}));
+
+/* ---------- cursor + magnetic buttons ---------- */
+const curEl=$('#cur'),curLbl=curEl.querySelector('b'); let cx=innerWidth/2,cy=innerHeight/2,tx=cx,ty=cy;
+addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY});
+document.addEventListener('pointerover',e=>{const t=e.target.closest('[data-cur],a,button');curEl.classList.toggle('big',!!t);curLbl.textContent=t?(t.dataset.cur||''):''});
+$$('.mag').forEach(m=>{m.addEventListener('pointermove',e=>{const r=m.getBoundingClientRect();m.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.3}px,${(e.clientY-r.top-r.height/2)*.4}px)`});m.addEventListener('pointerleave',()=>{m.style.transition='transform .7s var(--ease)';m.style.transform='';setTimeout(()=>m.style.transition='',700)})});
+(function loop(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;curEl.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(loop)})();
+
+/* ---------- touchable surface ---------- */
+(function(){const s=$('#surface');let r=0,tr=0,x=.5,y=.5,auto=true;
+  s.addEventListener('pointermove',e=>{const b=s.getBoundingClientRect();x=(e.clientX-b.left)/b.width;y=(e.clientY-b.top)/b.height;tr=Math.min(b.width,b.height)*.28;auto=false});
+  s.addEventListener('pointerleave',()=>{tr=0});
+  (function f(t){if(auto){const b=s.getBoundingClientRect();if(b.top<innerHeight&&b.bottom>0){tr=b.width*.22;x=.5+Math.cos(t/900)*.25;y=.5+Math.sin(t/700)*.25}}
+    r+=(tr-r)*.12;s.style.setProperty('--r',r+'px');s.style.setProperty('--x',x*100+'%');s.style.setProperty('--y',y*100+'%');requestAnimationFrame(f)})(0);
+})();
+
+/* ---------- hanging badge (pendulum) ---------- */
+(function(){
+  const stage=$('#stage'),badge=$('#badge'),rope=$('#ropePath'),rope2=$('#ropePath2'),card=badge.querySelector('.card2');
+  let L=300,th=.6,w=0,drag=false,last=performance.now(),prevTh=0;
+  const anchor=()=>({x:stage.clientWidth/2,y:-110});
+  badge.addEventListener('pointerdown',e=>{drag=true;badge.setPointerCapture(e.pointerId)});
+  badge.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();w-=4}else if(e.key==='ArrowRight'||e.key==='Enter'||e.key===' '){e.preventDefault();w+=4}});
+  badge.addEventListener('pointercancel',()=>drag=false); badge.addEventListener('lostpointercapture',()=>drag=false);
+  addEventListener('pointermove',e=>{if(!drag)return;const r=stage.getBoundingClientRect(),a=anchor();prevTh=th;th=Math.atan2(e.clientX-r.left-a.x,Math.max(40,e.clientY-r.top-a.y));w=(th-prevTh)*60});
+  addEventListener('pointerup',()=>drag=false);
+  (function step(now){const dt=Math.min(.033,(now-last)/1000);last=now;L=Math.min(380,stage.clientHeight*.62);
+    if(!drag){w+=(-14*Math.sin(th)-1.3*w)*dt;th+=w*dt}
+    const a=anchor(),bx=a.x+Math.sin(th)*L,by=a.y+Math.cos(th)*L;
+    badge.style.transform=`translate(${bx-125}px,${by}px) rotate(${-th*57.3}deg) perspective(800px) rotateY(${clamp(w*14,-50,50)}deg)`;
+    card.style.setProperty('--sh',clamp(th*120,-100,100)+'%');
+    const mx=(a.x+bx)/2-Math.sin(th)*20,my=(a.y+by)/2+18,d=`M${a.x-12},${a.y} Q${mx},${my} ${bx-8},${by+6} M${a.x+12},${a.y} Q${mx},${my} ${bx+8},${by+6}`;
+    rope.setAttribute('d',d);rope2.setAttribute('d',d);requestAnimationFrame(step)})(last);
+})();
+
+/* ---------- scroll engine for sticky scenes ---------- */
+const SC={manifesto:$('#manifesto'),expand:$('#expand'),disco:$('#disco'),redblue:$('#redblue'),ice:$('#ice')};
+const iImgs=$$('#icard img'),iWords=$$('#ice .iword span'),sparks=$$('#icard .spark');
+const IDESC=['Sorriso d\'argento sotto gli occhiali scuri, la mano tatuata a scheletro davanti alla bocca.','Il pendente iced con il vector Reebok e le lettere SSG, su doppia catena cubana.','Cappello NY iced e catene: il logo degli Yankees è ovunque, anche sulla copertina di MATTIA.'];
+let iLast=-1;
+const floats=$$('#expand .float').map(el=>({el,x:+el.dataset.x,y:+el.dataset.y,s:+el.dataset.s}));
+const htrack=$('#htrack'),dcards=$$('.dcard'),frows=$$('.frow').map(el=>({el,dir:+el.dataset.dir,x:0}));
+const nav=$('#nav'),prog=$('#progress'),secs=$$('main > section, main > .scene'),navA=$$('nav ul a');
+let lastY=scrollY,vel=0,lastNav=0;
+const sp=el=>clamp((scrollY-el.offsetTop)/(el.offsetHeight-innerHeight));
+window.scrollVel=0;
+
+function tick(){
+  const y=scrollY,vh=innerHeight,max=document.documentElement.scrollHeight-vh;
+  vel+=((y-lastY)-vel)*.15; lastY=y; window.scrollVel=vel;
+  prog.style.transform=`scaleX(${max>0?y/max:0})`;
+  $('#hudP').textContent=String(Math.round(max>0?y/max*100:0)).padStart(3,'0');
+  if(Math.abs(y-lastNav)>8){nav.classList.toggle('hide',y>lastNav&&y>300);lastNav=y}
+  let idx=0; secs.forEach((s,i)=>{if(s.offsetTop<=y+vh*.5)idx=i});
+  $('#hudN').textContent=String(idx+1).padStart(2,'0'); $('#hudT').textContent=secs[idx].dataset.t;
+  navA.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+secs[idx].id));
+
+  // 02 manifesto: words light up one by one
+  { const p=sp(SC.manifesto),n=Math.floor(ss(.05,.85,p)*words.length+.001);
+    words.forEach((w,i)=>w.classList.toggle('on',i<n)); }
+
+  // 03 expand: card → full screen, title splits in from the sides, covers float away
+  { const p=sp(SC.expand),g=eo(ss(.08,.62,p)),ix=37*(1-g),iy=30*(1-g),r=22*(1-g);
+    $('#xcard').style.clipPath=`inset(${iy}% ${ix}% ${iy}% ${ix}% round ${r}px)`;
+    $('#xcard img').style.transform=`scale(${1.35-.35*g}) translateY(${(p-.5)*-6}%)`;
+    const t=eo(ss(0,.38,p)),out=ss(.62,.8,p);
+    $('#xt1').style.transform=`translateX(${(1-t)*-45}vw) translateY(${out*-30}vh)`; $('#xt1').style.opacity=1-out;
+    $('#xt2').style.transform=`translateX(${(1-t)*45}vw) translateY(${out*30}vh)`; $('#xt2').style.opacity=1-out;
+    floats.forEach(f=>{const fo=ss(.25,.55,p);f.el.style.left=f.x+'%';f.el.style.top=f.y+'%';
+      f.el.style.transform=`translate(-50%,-50%) translateY(${(.3-p)*f.s*60}vh) scale(${1-fo*.4}) rotate(${(f.x-50)*.08*(1-p)}deg)`;f.el.style.opacity=1-fo});
+    const c=ss(.72,.86,p); $('#xcap').style.opacity=c; $('#xcap').style.transform=`translateY(${(1-c)*20}px)`; }
+
+  // 04 disco: horizontal track, cards skew with scroll speed
+  { const p=sp(SC.disco),dist=htrack.scrollWidth-innerWidth;
+    htrack.style.transform=`translateX(${-p*Math.max(0,dist)}px)`;
+    const sk=clamp(vel*.06,-8,8);
+    dcards.forEach(c=>{const r=c.getBoundingClientRect(),cx=(r.left+r.width/2)/innerWidth-.5;
+      c.style.transform=`skewX(${-sk}deg) rotate(${cx*-4}deg)`;c.querySelector('img').style.transform=`translateX(${cx*-14}%)`});
+    $('#drail').style.transform=`scaleX(${p})`; $('#dnum').textContent='0'+Math.min(6,1+Math.floor(p*6)); }
+
+  // 05 red & blue: panel opens, words cross
+  { const P=sp(SC.redblue),p=Math.min(1,P/.6),g=eo(ss(.05,.5,p)),k=ss(.62,.95,P); // p: red meets blue; k: the red fades away, the blue takes over
+    const fb=1-eo(ss(.82,1,P)); // the blue panel goes full-bleed so Blue Tape can pick up the same frame
+    $('#rpanel').style.clipPath=`inset(${(40-34*g)*fb}% ${(42-30*g)*fb}% round ${18*fb}px)`;
+    const w=eo(ss(.28,.62,p)),fl=eo(ss(.64,.9,P)),c=115-65*w-80*fl;           // the blue side sweeps over the whole panel
+    $('#bpanel').style.clipPath=`polygon(${c+9}% 0,100% 0,100% 100%,${c-9}% 100%)`;
+    const red=1-ss(.62,.8,P);                                                    // the red drains out: no colour, then nothing
+    $('#rred').style.opacity=red; $('#rred').style.filter=`saturate(${red}) brightness(${.4+.6*red})`;
+    $('#rb1').style.transform=`translateX(${(-.6+p*1.3)*60}vw)`;
+    $('#rb1').style.opacity=1-ss(.62,.78,P); $('#rb1').style.filter=`blur(${ss(.62,.78,P)*18}px)`; $('#rb1').style.letterSpacing=`${-.05+ss(.62,.78,P)*.12}em`;
+    const dom=eo(ss(.74,1,P));
+    const r2=$('#rb2'),cx=-(innerWidth/2-r2.offsetWidth/2);r2.style.transform=`translateX(${(.6-p*1.3)*60*(1-dom)}vw) translateX(${cx*dom}px) translateY(${dom*-30}%) scale(${1+dom*.45})`;
+    $('#rb2').style.setProperty('--fill',ss(.7,.88,P));
+    $('#redblue').style.setProperty('--dom',dom);
+    $('#rbcap').style.opacity=ss(.55,.7,p); $('#rbp1').style.opacity=1-ss(.66,.76,P); $('#rbp2').style.opacity=ss(.76,.86,P);
+    $('#rbimg').style.transform=`scale(${1.15-.15*p}) translateX(${(p-.5)*-4}%)`; $('#rbimg').style.filter=`saturate(${1-fl*.6}) hue-rotate(${fl*-25}deg) brightness(${1+fl*.15})`;
+    window.rbKill=ss(.64,.85,P);
+    const rv=$('#rbvid'),vo=ss(.4,.62,p)*(1-ss(.62,.78,P)); rv.style.opacity=vo; rv.style.transform=`scale(${1.1-.1*ss(.4,.62,p)})`;
+    const inView=P>0.02&&P<.999; if(inView&&rv.paused&&vo>.01) rv.play().catch(()=>{}); if((!inView||vo<=.01)&&!rv.paused) rv.pause(); }
+  { const el=$('#numbers'),r=el.getBoundingClientRect(),q=clamp((innerHeight-r.top)/(innerHeight+r.height));
+    $('#npend').style.transform=`translateY(${(q-.5)*-160}px) rotate(${(q-.5)*30}deg) scale(${.85+q*.25})`; }
+
+
+  // 06 ice: zoom into the grillz, then pendant, then NY
+  { const p=sp(SC.ice);
+    const z=ss(.05,.34,p), x1=ss(.3,.4,p), x2=ss(.5,.58,p), x3=ss(.75,.83,p);
+    iImgs[0].style.transformOrigin='42% 52%'; iImgs[0].style.transform=`scale(${1+z*2.6})`; iImgs[0].style.opacity=1-x1;
+    iImgs[1].style.opacity=x1*(1-x2); iImgs[1].style.transform=`scale(${1.35-.35*x1+ss(.4,.5,p)*.1})`;
+    iImgs[2].style.opacity=x2*(1-x3); iImgs[2].style.transform=`scale(${1.25-.25*x2}) rotate(${(1-x2)*-6}deg)`;
+    iImgs[3].style.opacity=x3; iImgs[3].style.transform=`scale(${1.25-.25*x3})`;
+    $('#icard').style.transform=`translateY(${(1-ss(0,.12,p))*12}vh) rotate(${(p-.5)*-4}deg)`;
+    const idx=p<.45?0:p<.72?1:2; window.icePend=idx===1?1:0;
+    if(idx!==iLast){iLast=idx;iWords.forEach((w,i)=>w.classList.toggle('on',i===idx));$('#idesc').textContent=IDESC[idx];$('#inum').textContent='0'+(idx+1);
+      $('#ishine').animate([{transform:'translateX(-120%)'},{transform:'translateX(120%)'}],{duration:900,easing:'cubic-bezier(.16,1,.3,1)'});}
+    $('#ibar').style.transform=`scaleX(${p})`;
+    const sp1=ss(.36,.44,p)*(1-ss(.5,.55,p)), sp2=ss(.56,.62,p)*(1-ss(.74,.78,p));
+    sparks.forEach(s=>s.style.opacity=Math.max(sp1,sp2)); }
+
+  // feats marquee, faster with scroll velocity
+  frows.forEach(f=>{f.x+=f.dir*(.6+Math.abs(vel)*.35);const w=f.el.scrollWidth/2;if(f.x<-w)f.x+=w;if(f.x>0)f.x-=w;f.el.style.transform=`translateX(${f.x}px)`});
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+</script>
+
+<!-- ================= 3D: CHAIN + SPIKE STAR + CUBES ================= -->
+<script type="module" src="assets/scene.js?v=63"></script>
+</body>
+</html>
+
+</body></html>
